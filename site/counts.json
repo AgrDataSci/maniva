@@ -1,6 +1,6 @@
 {
   "note": "Counts shown on the home page. Each number is taken from the layer repository named in sources. Update this file when a layer changes, and the page follows in every language.",
-  "updated": "2026-11-26",
+  "updated": "2026-12-06",
   "sources": {
     "knowledge": "AgrDataSci/tricot-knowledge-base, index.json and the topic map in SKILL.md",
     "protocols": "AgrDataSci/tricot-protocols, folders in protocols/",
@@ -29,6 +29,7 @@
     "use_cases": 12,
     "decision_records": 9,
     "r_packages": 4,
+    "python_ports": 3,
     "reporting_standards": 1,
     "templates": 1
   }
