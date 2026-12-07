@@ -106,9 +106,9 @@ available      under       under          under           under         │
                              │                                          │
                              │              ┌───────────────┬───────────┴───┐
                              │              │               │               │
-                             └────────► workflows      R packages       template
-                                      use cases and  gosset and the   reproducible
-                                    decision records  ClimMob suite   FAIR projects
+                             └────────► workflows       packages        template
+                                      use cases and    R, with       reproducible
+                                    decision records  Python ports    FAIR projects
 ```
 
 ```

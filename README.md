@@ -46,10 +46,12 @@ Each layer lives in its own repository, with its own versions, license and DOI. 
 |---|---|---|---|
 | [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base) | Literature | Verified cards for the open-access tricot literature, with an expert skill | Active, skill available |
 | [tricot-protocols](https://github.com/AgrDataSci/tricot-protocols) | Methods | Standard operating procedures, surveys and trait metadata, in five languages | Available, skill planned |
+| [tricot-workshop](https://github.com/AgrDataSci/tricot-workshop) | Methods | Open materials for the Experimental Design Workshop, design of agricultural and food experiments with farmers and consumers. Session slides draw on every layer, and the [site](https://agrdatasci.github.io/tricot-workshop/) shows them | Active, skill available |
 | [tricot-data](https://github.com/AgrDataSci/tricot-data) | Data | Harmonized trial data in JSON and Parquet, archived on Zenodo | Available, skill available |
 | [environment-data](https://github.com/AgrDataSci/environment-data) | Data | Daily weather, elevation and soil properties for any point, from CHIRPS, CHIRTS, AgERA5, Copernicus DEM and SoilGrids, as agent skills | Active, skill available |
-| [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) | Analysis | The team's analytical approaches, as curated use cases with decision records on methods and their limits, including how trial data link with climate, soil and other environmental data | Active, skill available |
+| [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) | Analysis | The team's analytical approaches, as curated use cases with decision records on methods and their limits, including how trial data link with climate, soil and other environmental data. R scripts are the source of truth, and each use case carries a Python translation checked against R | Active, skill available |
 | [gosset](https://github.com/AgrDataSci/gosset), [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools), [climatrends](https://github.com/AgrDataSci/climatrends), [chirps](https://github.com/AgrDataSci/chirps) and [ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis) | Analysis | The R packages the workflows run on, for ranking models, ClimMob data, climate indices and rainfall, plus the workflow behind ClimMob reports | Active, packages on CRAN, report workflow on GitHub |
+| [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) | Analysis | Python ports of the R packages PlackettLuce, gosset and climatrends, for people and AI agents that cannot run R. Each mirrors its R package function by function and is tested against values computed in R | Experimental, installed from GitHub |
 | [maniva-reports](https://github.com/AgrDataSci/maniva-reports) | Analysis | The report standard, page layout and R workflow that turn trial data into technical reports, annual reports for CGIAR and PRMS and key result stories, delivered as PDF and Word, machine-readable for CGIAR reporting tools | Under construction, skill available |
 | [template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis) | Analysis | A template for FAIR and reproducible analysis projects, with decision records, tests and provenance linking outputs to data, protocols and evidence | Active, skill available |
 
@@ -79,9 +81,9 @@ available      under       under        available         under         │
                              │                                          │
                              │              ┌───────────────┬───────────┴───┬───────────────┐
                              │              │               │               │               │
-                             └────────► workflows      R packages       template         reports
-                                      use cases and  gosset and the   reproducible   technical and
-                                    decision records  ClimMob suite   FAIR projects  annual reports
+                             └────────► workflows       packages        template         reports
+                                      use cases and    R, with       reproducible   technical and
+                                    decision records  Python ports    FAIR projects  annual reports
 ```
 
 Each layer holds one repository per domain, and repositories are named by their domain, so the tricot repositories keep their names as other domains join. A domain adds a repository to a layer only when it has that kind of content, and most domains will add data and workflows alone.
@@ -92,7 +94,7 @@ The key called what depends on a common identity for germplasm. The design, and 
 
 The layers connect through shared identifiers. A paper card names the dataset its findings rest on, a dataset names the protocol that produced it, and protocols and data share trait definitions from the Crop Ontology. An assistant can follow those links from a finding to the trials behind it.
 
-The analysis layer has four parts. The workflows say which method to use and why, the R packages run it, the template packages a new analysis so others can rerun, trace and cite it, and maniva-reports turns the results into technical and annual reports. Every request for a report goes through maniva-reports, which sets the sections, the layout, the CGIAR reporting fields and the statement that the report was generated with AI through maniva. The template draws on the other layers too, since its provenance entries link each output to the data, protocol and evidence behind it.
+The analysis layer has four parts. The workflows say which method to use and why, in R with a Python translation checked against R, the R packages run it, and their Python ports run it where R is not available, the template packages a new analysis so others can rerun, trace and cite it, and maniva-reports turns the results into technical and annual reports. Every request for a report goes through maniva-reports, which sets the sections, the layout, the CGIAR reporting fields and the statement that the report was generated with AI through maniva. The template draws on the other layers too, since its provenance entries link each output to the data, protocol and evidence behind it.
 
 ## Principles
 
