@@ -1,0 +1,133 @@
+{
+  "title": "maniva. An open commons for agricultural research",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>maniva is an open commons for agricultural research. It links evidence, protocols, data and analysis so that people and AI assistants can use them together. tricot (triadic comparison of technology options) is its first domain.</p><p>Each layer lives in its own repository with its own skill, licence and citation. The knowledge base holds verified cards on the published literature. The protocols layer holds standard operating procedures whose traits map to the Crop Ontology, and the open materials of the Experimental Design Workshop. The data layer holds harmonized tricot trial data and an environment layer that fetches daily weather, elevation and soil properties for any point, for use with the trials or on their own. The analysis layer holds curated workflows with decision records, the R packages they run on and their Python ports for assistants that cannot run R, a template for reproducible projects and a report standard for technical and annual reports.</p><p>One entry point routes each question to the layer that answers it, so a user can move from a published finding to the trials, protocols, environmental conditions and methods behind it in one conversation. Further domains, such as household, breeding and agronomy data, join as they meet the same standards.</p><p>Each layer has its own citation and DOI. When you use a specific layer, cite that repository too, and cite the original papers for any finding. Website: <a href=\"https://agrdatasci.github.io/maniva/\">agrdatasci.github.io/maniva</a>.</p>",
+  "creators": [
+    {
+      "name": "de Sousa, Kauê",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-7571-7845"
+    },
+    {
+      "name": "Laporte, Marie-Angélique",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-8461-9745"
+    },
+    {
+      "name": "Youngberg, Brayden",
+      "affiliation": "Bioversity International",
+      "orcid": "0009-0008-0103-0208"
+    },
+    {
+      "name": "Cremaschi, Almendra",
+      "affiliation": "Bioversity International; Universidad Nacional de San Martín",
+      "orcid": "0000-0001-8932-5626"
+    },
+    {
+      "name": "Chase, Rachel",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-5859-6455"
+    },
+    {
+      "name": "Rouard, Mathieu",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0003-0284-1885"
+    },
+    {
+      "name": "Guignon, Valentin",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0003-0903-6811"
+    },
+    {
+      "name": "van Etten, Jacob",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0001-7554-2558"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "citizen science",
+    "on-farm testing",
+    "AI-ready documentation",
+    "FAIR principles",
+    "open science",
+    "tricot",
+    "product testing",
+    "Crop Ontology",
+    "plant breeding",
+    "agricultural data",
+    "AI agents",
+    "climate data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AgrDataSci/maniva",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://agrdatasci.github.io/maniva/",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "10.5281/zenodo.17112491",
+      "relation": "hasPart",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.18428279",
+      "relation": "hasPart",
+      "scheme": "doi",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "10.5281/zenodo.15224388",
+      "relation": "hasPart",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.3976631",
+      "relation": "hasPart",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/AgrDataSci/tricot-knowledge-base",
+      "relation": "hasPart",
+      "scheme": "url",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://github.com/AgrDataSci/tricot-workshop",
+      "relation": "hasPart",
+      "scheme": "url",
+      "resource_type": "lesson"
+    },
+    {
+      "identifier": "https://github.com/AgrDataSci/tricot-analysis-workflows",
+      "relation": "hasPart",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/AgrDataSci/maniva-reports",
+      "relation": "hasPart",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/AgrDataSci/environment-data",
+      "relation": "hasPart",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

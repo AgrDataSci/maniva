@@ -8,14 +8,18 @@ abstract: >-
   domain. Each layer lives in its own repository with its own skill, licence
   and citation. The knowledge base holds verified cards on the published
   literature. The protocols layer holds standard operating procedures whose
-  traits map to the Crop Ontology. The data layer holds harmonized trial data.
+  traits map to the Crop Ontology, and the open materials of the
+  Experimental Design Workshop. The data layer holds harmonized tricot trial
+  data and an environment layer that fetches daily weather, elevation and
+  soil properties for any point, for use with the trials or on their own.
   The analysis layer holds curated workflows with decision records, the R
-  packages they run on, a template for reproducible projects and a report
-  standard for technical and annual reports. One entry
-  point routes each question to the layer that answers it, so a user can move
-  from a published finding to the trials, protocols and methods behind it in
-  one conversation. Further domains, such as climate and household data, join
-  as they meet the same standards.
+  packages they run on and their Python ports for assistants that cannot
+  run R, a template for reproducible projects and a report standard for
+  technical and annual reports. One entry point routes each question to the
+  layer that answers it, so a user can move from a published finding to the
+  trials, protocols, environmental conditions and methods behind it in one
+  conversation. Further domains, such as household, breeding and agronomy
+  data, join as they meet the same standards.
 version: "1.0.0"
 doi: 10.5281/zenodo.24011051
 date-released: 2026-11-06
@@ -23,7 +27,7 @@ authors:
   - family-names: de Sousa
     given-names: Kauê
     orcid: https://orcid.org/0000-0002-7571-7845
-    affiliation: "Bioversity International; University of Inland Norway"
+    affiliation: "Bioversity International"
   - family-names: Laporte
     given-names: Marie-Angélique
     orcid: https://orcid.org/0000-0002-8461-9745
