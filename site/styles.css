@@ -16,8 +16,8 @@
   --mark-line: #111111;
   --mark-node: #ffffff;
 
-  --display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
-  --body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --display: Inter, "Helvetica Neue", Arial, sans-serif;
+  --body: Inter, "Helvetica Neue", Arial, sans-serif;
 
   --step--1: 0.875rem;
   --step-0: 1.0625rem;
@@ -818,9 +818,12 @@ main > section {
 .home .link-row input { font-size: clamp(1rem, 0.8rem + 0.7vw, 1.25rem); }
 .home .btn { font-size: 1.05rem; padding: 0.7rem 1.2rem; }
 .home .hero-steps { margin-top: 0.8rem; }
-/* On phones the four layers stack, so the link comes first */
+/* On phones the link comes first */
 @media (max-width: 52rem) {
   .home .link-field { order: 1; }
-  .pillars { order: 2; }
   .home .lede { order: 4; }
 }
+
+/* What maniva holds, after the worked example */
+.holdings { border-top: 2px solid var(--ink); }
+.holdings .pillars { margin-top: 0; }
