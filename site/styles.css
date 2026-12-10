@@ -255,6 +255,68 @@ main > section {
 .section-head h2 { margin-bottom: 0.75rem; }
 .section-head p { color: var(--ink-soft); }
 
+/* One question, before and after maniva */
+.story { border-top: 2px solid var(--ink); }
+.story .section-head > p:not(.story-q) { margin-bottom: 0.5rem; }
+.story-q {
+  display: inline-block;
+  margin: 0;
+  background: var(--paper-2);
+  color: var(--ink) !important;
+  border-radius: 1.25rem 1.25rem 1.25rem 0.25rem;
+  padding: 0.8rem 1.1rem;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: var(--step-1);
+  line-height: 1.25;
+}
+.story-q::before { content: "\201C"; }
+.story-q::after { content: "\201D"; }
+:lang(fr) .story-q::before { content: "\00AB\202F"; }
+:lang(fr) .story-q::after { content: "\202F\00BB"; }
+.story-paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+.path {
+  border-top: 6px solid var(--stalk);
+  padding: 1.25rem 1.5rem 1rem;
+  border-radius: 0 0 1rem 1rem;
+  background: var(--paper-2);
+}
+.path-with { border-top-color: var(--leaf-logo); background: var(--sprout-wash); }
+.path h3 { font-size: var(--step-0); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); }
+.path-time {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: var(--step-3);
+  line-height: 1;
+  margin: 0.4rem 0 1rem;
+}
+.path-before .path-time { color: var(--stalk); }
+.path-with .path-time { color: var(--leaf); }
+.path p { max-width: 30em; }
+.path-before p:not(.path-time) { color: var(--ink-soft); }
+.path-parts { list-style: none; margin: 1.25rem 0 0.5rem; padding: 0; border-top: 1px solid var(--line); }
+.path-parts li {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--step--1);
+  line-height: 1.45;
+}
+.path-parts b { font-family: var(--display); }
+.story-try { margin: 2rem 0 0; }
+@media (max-width: 52rem) {
+  .story-paths { grid-template-columns: 1fr; }
+}
+@media (max-width: 30rem) {
+  .path-parts li { grid-template-columns: 1fr; gap: 0.1rem; }
+}
+
 /* Layers and router */
 .layers { border-top: 2px solid var(--ink); }
 .router {

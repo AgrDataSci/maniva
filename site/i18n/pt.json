@@ -156,6 +156,22 @@
     "An open commons for agricultural research": "Um bem comum aberto para a pesquisa agrícola",
     "maniva. An open commons for agricultural research": "maniva. Um bem comum aberto para a pesquisa agrícola",
     "maniva is an open commons for agricultural research. It links evidence, protocols, data and analysis so that people and AI assistants can use them together.": "maniva é um bem comum aberto para a pesquisa agrícola. Reúne evidências, protocolos, dados e análises para que pessoas e assistentes de IA possam usá-los juntos.",
-    "An open commons for agricultural research.": "Um bem comum aberto para a pesquisa agrícola."
+    "An open commons for agricultural research.": "Um bem comum aberto para a pesquisa agrícola.",
+    "One question, before and after maniva": "Uma pergunta, antes e depois da maniva",
+    "A bean breeder asks": "Uma melhorista de feijão pergunta",
+    "Which varieties do farmers prefer, and how sure are we?": "Quais variedades os agricultores preferem, e com que certeza?",
+    "Before maniva": "Antes da maniva",
+    "Missing": "Faltava",
+    "The answer was not in one place, and often not anywhere. Methods were hard to assess, and metadata and context were missing. The most important piece, linking trials with each other and with climate and soil, never existed.": "A resposta não estava em um só lugar, e muitas vezes em lugar nenhum. Os métodos eram difíceis de avaliar, e faltavam metadados e contexto. A peça mais importante, ligar os ensaios entre si e ao clima e ao solo, nunca existiu.",
+    "Asked the same question, an AI assistant had nothing to draw on and gave a generic or invented answer.": "Diante da mesma pergunta, um assistente de IA não tinha de onde partir e dava uma resposta genérica ou inventada.",
+    "With maniva": "Com a maniva",
+    "In one place": "Em um só lugar",
+    "She pastes one link into the AI assistant of her choice and asks the same question. Evidence, methods, metadata and integrated data sit in one place, so she gets an answer in minutes, with the sources cited and the R code to reproduce it.": "Ela cola um único link no assistente de IA de sua escolha e faz a mesma pergunta. Evidências, métodos, metadados e dados integrados estão em um só lugar, e ela recebe uma resposta em minutos, com as fontes citadas e o código R para reproduzi-la.",
+    "Farmer rankings from the common bean trials in tricot-data, linked to rainfall, temperature and soil for each site": "Classificações dos agricultores nos ensaios de feijão-comum do tricot-data, ligadas à chuva, à temperatura e ao solo de cada local",
+    "The variety ranking use case, with how far apart the varieties are and how sure the order is": "O caso de uso de classificação de variedades, que mostra a distância entre as variedades e o grau de certeza da ordem",
+    "Published findings, credited to the people behind them": "Resultados publicados, creditados às pessoas que os produziram",
+    "The survey, traits and metadata behind the trials": "O questionário, os caracteres e os metadados dos ensaios",
+    "Try it yourself": "Experimente você mesmo",
+    "https://github.com/AgrDataSci/maniva\nWhich common bean varieties do farmers prefer, and how sure are we?": "https://github.com/AgrDataSci/maniva\nQuais variedades de feijão-comum os agricultores preferem, e com que certeza?"
   }
 }

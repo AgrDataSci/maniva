@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="styles.css?v=17">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -104,6 +104,44 @@
   </div>
 
   <p class="lede">Agricultural research leaves papers, protocols, data and code in separate places, and using them takes someone who already knows where to look. maniva links and documents them, so anyone, and any AI assistant, can use them without that insider.</p>
+</section>
+
+<section id="example" class="story" aria-labelledby="story-title">
+  <div class="section-head">
+    <h2 id="story-title">One question, before and after maniva</h2>
+    <p>A bean breeder asks</p>
+    <p class="story-q">Which varieties do farmers prefer, and how sure are we?</p>
+  </div>
+
+  <div class="story-paths">
+    <article class="path path-before" aria-labelledby="path-before-title">
+      <h3 id="path-before-title">Before maniva</h3>
+      <p class="path-time">Missing</p>
+      <p>The answer was not in one place, and often not anywhere. Methods were hard to assess, and metadata and context were missing. The most important piece, linking trials with each other and with climate and soil, never existed.</p>
+      <p>Asked the same question, an AI assistant had nothing to draw on and gave a generic or invented answer.</p>
+    </article>
+    <article class="path path-with" aria-labelledby="path-with-title">
+      <h3 id="path-with-title">With maniva</h3>
+      <p class="path-time">In one place</p>
+      <p>She pastes one link into the AI assistant of her choice and asks the same question. Evidence, methods, metadata and integrated data sit in one place, so she gets an answer in minutes, with the sources cited and the R code to reproduce it.</p>
+      <ul class="path-parts">
+        <li><b>Data</b> <span>Farmer rankings from the common bean trials in tricot-data, linked to rainfall, temperature and soil for each site</span></li>
+        <li><b>Analysis</b> <span>The variety ranking use case, with how far apart the varieties are and how sure the order is</span></li>
+        <li><b>Knowledge base</b> <span>Published findings, credited to the people behind them</span></li>
+        <li><b>Protocols</b> <span>The survey, traits and metadata behind the trials</span></li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="prompt-box story-try">
+    <div class="prompt-head">
+      <span id="try-label">Try it yourself</span>
+      <button type="button" class="btn btn-quiet" data-copy="#try-prompt">Copy prompt</button>
+    </div>
+    <pre id="try-prompt" aria-labelledby="try-label" tabindex="0">https://github.com/AgrDataSci/maniva
+Which common bean varieties do farmers prefer, and how sure are we?</pre>
+    <p class="copy-status" role="status" aria-live="polite"></p>
+  </div>
 </section>
 
 <section id="layers" class="layers" aria-labelledby="layers-title">
