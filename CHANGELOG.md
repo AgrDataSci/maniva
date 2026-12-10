@@ -9,6 +9,7 @@ Changes made before this file existed are recorded in the [commit history](https
 ### Changed
 
 - The site now uses Inter for headings and text, as the tricot-workshop pages do, in place of Bricolage Grotesque and Atkinson Hyperlegible (10 Dec 2026).
+- The "Before maniva" card uses a lighter burgundy (#9a5a62) in light mode, so it stays distinct from the green "With maniva" card for readers with red-green colour blindness, with text contrast at 4.5 to 1 (10 Dec 2026). The brand burgundy, the logo and dark mode are unchanged.
 - The worked example now comes right after the link to paste, and the counts of what maniva holds follow it in their own section, on phones and on larger screens (10 Dec 2026).
 
 ### Added

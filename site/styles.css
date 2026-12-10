@@ -10,6 +10,7 @@
   --sprout: #9db596;
   --sprout-wash: #e6ede3;
   --stalk: #6b4044;
+  --stalk-soft: #9a5a62;
   --mark: #34512f;
   --box: #dcd5d5;
   --line: #cfdcca;
@@ -41,6 +42,7 @@
     --mark-node: #121a14;
     --leaf-logo: #8fb486;
     --stalk: #c9979c;
+    --stalk-soft: #c9979c;
     --mark: #eef3ea;
     --box: #2c2527;
   }
@@ -280,7 +282,7 @@ main > section {
   gap: 2rem;
 }
 .path {
-  border-top: 6px solid var(--stalk);
+  border-top: 6px solid var(--stalk-soft);
   padding: 1.25rem 1.5rem 1rem;
   border-radius: 0 0 1rem 1rem;
   background: var(--paper-2);
@@ -294,7 +296,7 @@ main > section {
   line-height: 1;
   margin: 0.4rem 0 1rem;
 }
-.path-before .path-time { color: var(--stalk); }
+.path-before .path-time { color: var(--stalk-soft); }
 .path-with .path-time { color: var(--leaf); }
 .path p { max-width: 30em; }
 .path-before p:not(.path-time) { color: var(--ink-soft); }
