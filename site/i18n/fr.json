@@ -156,6 +156,22 @@
     "An open commons for agricultural research": "Une ressource collaborative ouverte pour la recherche agricole",
     "maniva. An open commons for agricultural research": "maniva. Une ressource collaborative ouverte pour la recherche agricole",
     "maniva is an open commons for agricultural research. It links evidence, protocols, data and analysis so that people and AI assistants can use them together.": "maniva est une ressource collaborative ouverte pour la recherche agricole. Elle relie résultats scientifiques, protocoles, données et analyses pour que les personnes et les assistants d’IA puissent les utiliser ensemble.",
-    "An open commons for agricultural research.": "Une ressource collaborative ouverte pour la recherche agricole."
+    "An open commons for agricultural research.": "Une ressource collaborative ouverte pour la recherche agricole.",
+    "One question, before and after maniva": "Une question, avant et après maniva",
+    "A bean breeder asks": "Une sélectionneuse de haricot demande",
+    "Which varieties do farmers prefer, and how sure are we?": "Quelles variétés les agriculteurs préfèrent-ils, et avec quelle certitude ?",
+    "Before maniva": "Avant maniva",
+    "Days": "Des jours",
+    "She emails someone on our team, who digs out the right paper, the protocol, the dataset and an analysis script. It takes days and depends on knowing the right person.": "Elle écrit à quelqu’un de notre équipe, qui retrouve le bon article, le protocole, le jeu de données et un script d’analyse. Cela prend des jours et suppose de connaître la bonne personne.",
+    "If she asks an AI assistant instead, she gets a generic or invented answer.": "Si elle interroge plutôt un assistant d’IA, elle obtient une réponse générique ou inventée.",
+    "With maniva": "Avec maniva",
+    "Minutes": "Minutes",
+    "She pastes one link into her AI assistant and asks the same question. She gets an answer in minutes, drawn from the trial data, with the sources cited and the R code to reproduce it.": "Elle colle un seul lien dans son assistant d’IA et pose la même question. Elle obtient une réponse en quelques minutes, tirée des données d’essais, avec les sources citées et le code R pour la reproduire.",
+    "Farmer rankings from the common bean trials in tricot-data": "Les classements des agriculteurs dans les essais de haricot commun de tricot-data",
+    "The variety ranking use case, with how far apart the varieties are and how sure the order is": "Le cas d’usage sur le classement des variétés, qui montre l’écart entre les variétés et la fiabilité de l’ordre",
+    "Published findings, credited to the people behind them": "Les résultats publiés, attribués aux personnes qui les ont obtenus",
+    "The survey and traits the trials used": "Le questionnaire et les caractères utilisés dans les essais",
+    "Try it yourself": "Essayez vous-même",
+    "https://github.com/AgrDataSci/maniva\nWhich common bean varieties do farmers prefer, and how sure are we?": "https://github.com/AgrDataSci/maniva\nQuelles variétés de haricot commun les agriculteurs préfèrent-ils, et avec quelle certitude ?"
   }
 }
