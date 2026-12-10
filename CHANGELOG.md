@@ -6,6 +6,12 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ## Unreleased
 
+### Changed
+
+- The site now uses Inter for headings and text, as the tricot-workshop pages do, in place of Bricolage Grotesque and Atkinson Hyperlegible (10 Dec 2026).
+- The "Before maniva" card uses a lighter burgundy (#9a5a62) in light mode, so it stays distinct from the green "With maniva" card for readers with red-green colour blindness, with text contrast at 4.5 to 1 (10 Dec 2026). The brand burgundy, the logo and dark mode are unchanged.
+- The worked example now comes right after the link to paste, and the counts of what maniva holds follow it in their own section, on phones and on larger screens (10 Dec 2026).
+
 ### Added
 
 - A worked example on the home page, after Jacob van Etten's suggestion (10 Dec 2026). A bean breeder asks which varieties farmers prefer and how sure we can be. The section sets the situation before maniva (methods hard to assess, missing metadata and context, no integration of trials with each other or with climate and soil, so AI assistants gave generic or invented answers) against maniva (evidence, methods, metadata and integrated data in one place, reached with one link from the AI assistant of the user's choice), names what each layer adds to the answer, and offers the question with the maniva link to copy. In every language.
