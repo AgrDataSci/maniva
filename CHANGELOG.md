@@ -8,6 +8,7 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ### Changed
 
+- Agents run the analysis in Python by default (11 Dec 2026). Rule 9 of `SKILL.md`, rule 15 of `AGENTS.md`, `llms.txt`, the routing table and the README analysis paragraph now send an assistant to the checked Python translation first. It uses R only when R is already installed with its packages, or when the user asks for R, and never tries to install it. Most assistants have no R, and before this change they spent turns trying to install it. The ports are pinned to the commits every parity test passed with, in `requirements-python.txt` and `requirements-pygosset.txt` of tricot-analysis-workflows. The R scripts stay the source of truth.
 - The site now uses Inter for headings and text, as the tricot-workshop pages do, in place of Bricolage Grotesque and Atkinson Hyperlegible (10 Dec 2026).
 - The "Before maniva" card uses a lighter burgundy (#9a5a62) in light mode, so it stays distinct from the green "With maniva" card for readers with red-green colour blindness, with text contrast at 4.5 to 1 (10 Dec 2026). The brand burgundy, the logo and dark mode are unchanged.
 - The worked example now comes right after the link to paste, and the counts of what maniva holds follow it in their own section, on phones and on larger screens (10 Dec 2026).
