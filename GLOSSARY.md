@@ -4,7 +4,7 @@ Plain explanations of the words used across maniva and its repositories. You do 
 
 ## Using maniva
 
-**AI assistant.** A program you talk to in your own words, such as Claude or ChatGPT, on a website or a phone app. It reads what you give it, such as a link, and answers.
+**AI assistant.** A program you talk to in your own words, such as Claude or ChatGPT, on a website or a phone app. It reads what you give it, such as a link, and answers. maniva is tested with Claude and ChatGPT. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested.
 
 **Link.** The web address of maniva, `https://github.com/AgrDataSci/maniva`. Pasting it into an assistant lets the assistant read maniva and follow it to the right papers, protocols, data and code.
 

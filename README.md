@@ -28,7 +28,7 @@ You need no installation and no code.
    ```text
    https://github.com/AgrDataSci/maniva
    ```
-2. Paste it into Claude or ChatGPT, on the website or the phone app.
+2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
 3. Ask your question in your own words, for example "Which sweetpotato varieties did farmers in Ghana prefer, and how sure can we be?"
 
 The assistant answers from the published evidence, protocols, data and analysis in maniva, says which part each statement comes from, and links the sources. When it computes a result, it shows the code it ran. Weather and soil data need a one-time connector, explained in [environment-data](https://github.com/AgrDataSci/environment-data#what-you-need). The [glossary](GLOSSARY.md) explains the words used across maniva, such as layer, skill and connector.
