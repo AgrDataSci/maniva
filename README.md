@@ -22,19 +22,30 @@ maniva makes each asset AI-ready, which means each one comes with a lightweight 
 
 ## Use it
 
-**Share this one link.** Copy the link below, paste it into an AI assistant with web access and ask your question.
+You need no installation and no code.
 
-```text
-https://github.com/AgrDataSci/maniva
-```
+1. Copy this link.
+   ```text
+   https://github.com/AgrDataSci/maniva
+   ```
+2. Paste it into Claude or ChatGPT, on the website or the phone app.
+3. Ask your question in your own words, for example "Which sweetpotato varieties did farmers in Ghana prefer, and how sure can we be?"
 
-The assistant reads [`AGENTS.md`](AGENTS.md) and [`SKILL.md`](SKILL.md), which route the question to the right layer and load only what it needs. The same link keeps working as layers are added.
+The assistant answers from the published evidence, protocols, data and analysis in maniva, says which part each statement comes from, and links the sources. When it computes a result, it shows the code it ran. Weather and soil data need a one-time connector, explained in [environment-data](https://github.com/AgrDataSci/environment-data#what-you-need). The [glossary](GLOSSARY.md) explains the words used across maniva, such as layer, skill and connector.
+
+**AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md). They route the question to the right layer and load only what it needs.
+
+---
+
+*The rest of this page is for people who want to know how maniva is built, or who work with its files and code directly.*
+
+## Skills and plugins
+
+The same link keeps working as layers are added. Every skill is plain markdown, so any AI tool can read it, starting from the `SKILL.md` of the layer you need.
 
 **In Claude.** Upload this repository's `SKILL.md` as a skill to reach every layer from one place, or download the skill of a single layer from its repository. Each skill loads only a small index and opens detailed files when a question needs them.
 
 **In Claude Code.** This repository will become a plugin marketplace, so a single command installs every layer. Until then, clone the layer repositories into your skills directory.
-
-**With other AI tools or by hand.** Every skill is plain markdown. Start from the `SKILL.md` of the layer you need.
 
 ## The repositories
 
