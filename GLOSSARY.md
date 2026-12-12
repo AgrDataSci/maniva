@@ -46,7 +46,7 @@ Plain explanations of the words used across maniva and its repositories. You do 
 
 **R and Python.** Two programming languages for analysing data. The team writes its methods in R, and Python versions checked against R let AI assistants run the same analysis.
 
-**Port.** A copy of a program in another language. pyPlackettLuce, pygosset and pyclimatrends are the Python ports of the R packages PlackettLuce, gosset and climatrends.
+**Port.** A copy of a program in another language. pyPlackettLuce, pygosset, pyclimatrends and pyClimMobTools are the Python ports of the R packages PlackettLuce, gosset, climatrends and ClimMobTools.
 
 **Package.** A bundle of ready-made code for one job, such as gosset for ranking data.
 
