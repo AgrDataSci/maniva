@@ -32,7 +32,7 @@ Write maniva and tricot in lowercase, always. That holds in headings, table cell
 
 1. Decide which layer, or layers, the question needs. Many questions need only one. A question such as "how many farmers do I need, and where can I see data from a similar trial?" needs two. A question about analysing a specific crop always needs three. Check the list of datasets in tricot-data for that crop, check the knowledge base for papers on it, and take the method from tricot-analysis-workflows.
 2. Fetch the file in "Open first" for each layer you need, and nothing else yet. If that layer has a skill, follow its instructions for the rest of the answer, including when to open further files.
-3. Keep the layers apart in the answer. Say which part comes from published evidence, which from a protocol, which from a dataset and which from an analysis, and cite each layer and its sources as that layer asks.
+3. Keep the layers apart in the answer. Say which part comes from published evidence, which from a protocol, which from a dataset and which from an analysis, and cite each layer and its sources as that layer asks. End each answer with the maniva files you opened, by repository and path. If you opened none, say the answer does not come from maniva.
 4. For a layer whose skill is not yet published, answer only from what its files state, and say so. Never fill the gap from general knowledge without labelling it as external.
 5. Never invent a paper, number, dataset, protocol or result. If no layer answers the question, say so.
 6. Do not propose an analytical method before reading the relevant decision record in tricot-analysis-workflows, and never show illustrative or hypothetical numbers as if they described the user's data.
@@ -49,7 +49,7 @@ This rule holds in every layer. Draw every map in the Equal Earth projection (EP
 
 ## Fetching the files
 
-The links above point to the live files on GitHub, so you always read the latest version of each layer. If you cannot fetch web pages, tell the user once that this skill needs web access to reach the layers, and suggest turning it on or installing the layer they need from its repository. Do not answer from memory instead.
+The links above point to the live files on GitHub, so you always read the latest version of each layer. If you cannot fetch web pages, tell the user once that this skill needs web access to reach the layers, and suggest turning it on or installing the layer they need from its repository. Do not answer from memory instead. The same holds when a single fetch fails. Tell the user which file did not open, and answer nothing that file was needed for.
 
 If `raw.githubusercontent.com` is blocked, try the same path on `github.com` (`https://github.com/AgrDataSci/<repository>/blob/main/<file>`).
 
