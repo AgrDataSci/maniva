@@ -112,7 +112,7 @@
       <p>A good maniva answer does three things. Watch for answers that do not.</p>
       <ul class="checks">
         <li><b>It cites its source.</b> Findings name the paper, dataset or protocol they come from, with a link you can open.</li>
-        <li><b>It says what it does not know.</b> When maniva has no answer, the assistant should say so instead of inventing one.</li>
+        <li><b>It says what it does not know.</b> When maniva has no answer, the assistant should say so instead of inventing one. If it cannot name a maniva file it opened, it is answering from memory. Start again with the second link under "Share the maniva link".</li>
         <li><b>It keeps the layers apart.</b> Evidence, protocols, data and methods are named as such, so you can tell a published finding from a suggestion.</li>
       </ul>
     </li>
@@ -133,7 +133,7 @@ PRIVACY. Remove all identifying information, including names, emails, phone numb
 FORMAT. One markdown block, under 600 words.
 
 1. Session
-   - AI assistant and model
+   - AI assistant and model. If you do not know them, write "unknown" and I will fill them in.
    - How you reached maniva (link, uploaded skill or connector)
    - maniva version and commit. Fetch https://raw.githubusercontent.com/AgrDataSci/maniva/main/version.json and report "version" and the first 7 characters of "commit". If you cannot fetch it, write "unknown". Never guess a commit.
    - Number of exchanges
@@ -141,7 +141,7 @@ FORMAT. One markdown block, under 600 words.
 2. Tasks. For each request I made, give
    - type (evidence, data, analysis, protocol, setup, other)
    - my prompt, anonymised, as close to verbatim as possible
-   - the maniva files you actually opened, by repository and path
+   - the maniva files you actually opened, by repository and path, or "none" if you answered without opening any
    - outcome (solved, partly solved, failed)
    - any wrong or invented content, and how it was corrected
    - number of follow-up prompts needed
