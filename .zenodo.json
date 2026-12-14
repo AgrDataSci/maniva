@@ -100,10 +100,10 @@
       "resource_type": "software"
     },
     {
-      "identifier": "https://github.com/AgrDataSci/tricot-knowledge-base",
+      "identifier": "10.5281/zenodo.25207171",
       "relation": "hasPart",
-      "scheme": "url",
-      "resource_type": "publication-other"
+      "scheme": "doi",
+      "resource_type": "dataset"
     },
     {
       "identifier": "https://github.com/AgrDataSci/tricot-workshop",
