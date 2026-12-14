@@ -112,9 +112,9 @@
       "resource_type": "lesson"
     },
     {
-      "identifier": "https://github.com/AgrDataSci/tricot-analysis-workflows",
+      "identifier": "10.5281/zenodo.25201215",
       "relation": "hasPart",
-      "scheme": "url",
+      "scheme": "doi",
       "resource_type": "software"
     },
     {
