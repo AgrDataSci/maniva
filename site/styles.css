@@ -829,3 +829,180 @@ main > section {
 /* What maniva holds, after the worked example */
 .holdings { border-top: 2px solid var(--ink); }
 .holdings .pillars { margin-top: 0; }
+
+/* Home: promise and one-click ask (Dec 2026) */
+.home-promise {
+  max-width: 34em;
+  margin: 0.75rem auto 0;
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+}
+.ask-now { margin-top: 1.5rem; }
+.ask-label { font-weight: 700; margin: 0 0 0.6rem; }
+.ask-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+.btn-ask {
+  display: inline-block;
+  text-decoration: none;
+  font-size: var(--step-0);
+  padding: 0.95rem 1.5rem;
+  box-shadow: 0 0.3rem 0 var(--stalk);
+}
+.ask-note { margin: 0.9rem auto 0; max-width: 30em; font-size: var(--step--1); color: var(--ink-soft); }
+.home .link-field { margin: 1.5rem auto 0; text-align: left; }
+.home .link-field label { font-weight: 400; color: var(--ink-soft); font-size: var(--step--1); }
+.see-below { margin: 0.25rem 0 0; font-weight: 700; }
+
+/* One question, one real answer */
+.answer, .compare, .ask { border-top: 2px solid var(--ink); }
+.chat { max-width: 66rem; }
+.chat-q {
+  display: inline-block;
+  margin: 0 0 1.5rem;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 1.25rem 1.25rem 0.25rem 1.25rem;
+  padding: 0.85rem 1.2rem;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: var(--step-1);
+  line-height: 1.3;
+}
+.chat-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: start;
+}
+.chat-a {
+  background: var(--paper-2);
+  border-radius: 0.25rem 1.25rem 1.25rem 1.25rem;
+  padding: 1.25rem 1.5rem 0.5rem;
+}
+.chat-a p { max-width: 38em; }
+.ref {
+  display: inline-grid;
+  place-items: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  margin-right: 0.3rem;
+  border-radius: 50%;
+  background: var(--stalk);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  vertical-align: 0.1em;
+}
+.chat-fig { margin: 0.5rem 0 1.25rem; }
+.chat-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border-radius: 0.6rem;
+  border: 1px solid var(--line);
+}
+.chat-fig figcaption { margin-top: 0.4rem; font-size: var(--step--1); color: var(--ink-soft); }
+.notes { list-style: none; counter-reset: note; margin: 0; padding: 0; position: sticky; top: 1rem; }
+.notes li {
+  counter-increment: note;
+  position: relative;
+  padding: 0.75rem 0 0.75rem 2.1rem;
+  border-top: 1px solid var(--line);
+  font-size: var(--step--1);
+  line-height: 1.45;
+}
+.notes li:last-child { border-bottom: 1px solid var(--line); }
+.notes li::before {
+  content: counter(note);
+  position: absolute;
+  left: 0;
+  top: 0.8rem;
+  width: 1.45rem;
+  height: 1.45rem;
+  border-radius: 50%;
+  background: var(--stalk);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.chip {
+  display: inline-block;
+  margin: 0 0.3rem 0.3rem 0;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1.5px solid currentColor;
+}
+.chip-data { color: var(--leaf); }
+.chip-analysis { color: var(--ink); }
+.chip-knowledge { color: var(--stalk); }
+.opened { margin-top: 1.25rem; font-size: var(--step--1); color: var(--ink-soft); }
+.opened summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+.opened ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+@media (max-width: 52rem) {
+  .chat-body { grid-template-columns: 1fr; }
+  .notes { position: static; }
+}
+
+/* Without and with */
+.compare-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.side { border-top: 6px solid var(--stalk-soft); background: var(--paper-2); border-radius: 0 0 1rem 1rem; padding: 1.25rem 1.5rem 1rem; }
+.side-with { border-top-color: var(--leaf-logo); background: var(--sprout-wash); }
+.side h3 { font-size: var(--step-0); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); margin-bottom: 0.75rem; }
+.placeholder-tag {
+  display: inline-block;
+  border: 1.5px dashed var(--stalk);
+  color: var(--stalk);
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.side-without p:not(.placeholder-tag) { color: var(--ink-soft); }
+.gains { margin: 0; padding-left: 1.2rem; }
+.gains li { margin: 0.3rem 0; }
+@media (max-width: 52rem) { .compare-cols { grid-template-columns: 1fr; } }
+
+/* Ask your own question */
+.role-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
+.role-tabs [role="tab"] {
+  font: 700 var(--step--1)/1 var(--body);
+  color: var(--ink);
+  background: transparent;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.65rem 1.1rem;
+  cursor: pointer;
+}
+.role-tabs [role="tab"][aria-selected="true"] { background: var(--ink); color: var(--paper); }
+.asks { list-style: none; margin: 0; padding: 0; max-width: 52rem; }
+.asks li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.5rem;
+  background: var(--paper-2);
+  border-radius: 1rem 1rem 1rem 0.25rem;
+}
+.asks p { margin: 0; flex: 1 1 22rem; font-weight: 700; }
+.ask-links { display: flex; gap: 0.5rem; }
+.ask-links a {
+  font-size: var(--step--1);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+}
+.ask-links a:hover { background: var(--ink); color: var(--paper); }
+.ask-tip { margin-top: 1.5rem; color: var(--ink-soft); font-size: var(--step--1); }

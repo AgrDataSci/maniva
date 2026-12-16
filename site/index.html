@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=19">
+<link rel="stylesheet" href="styles.css?v=20">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -32,6 +32,7 @@
   </a>
   <nav aria-label="Main">
     <a href="use.html">How to use</a>
+    <a href="#answer">Example</a>
     <a href="#layers">Data sources</a>
     <a href="#why">About</a>
   </nav>
@@ -45,62 +46,145 @@
     <img class="wordmark-dark" src="logo/maniva-logo-horizontal-reversed.svg" alt="" width="640" height="181">
   </p>
   <h1>An open commons for agricultural research</h1>
+  <p class="home-promise">Give your AI assistant one link, and it answers from real trial data, published evidence and checked analysis code, with every source named.</p>
 
+  <div class="ask-now">
+    <p class="ask-label">Try it now with a real question</p>
+    <div class="ask-buttons">
+      <a class="btn btn-ask" data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which bean varieties do farmers in Nicaragua prefer, and how sure are we?" href="https://claude.ai/new">Ask in Claude</a>
+      <a class="btn btn-ask" data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which bean varieties do farmers in Nicaragua prefer, and how sure are we?" href="https://chatgpt.com/">Ask in ChatGPT</a>
+    </div>
+    <p class="ask-note">Opens your assistant with the maniva link and the question already typed. Sign in if it asks, then send.</p>
+  </div>
 
   <div class="link-field">
-    <label for="share-link">Paste this into any AI assistant with web access, then ask your question.</label>
+    <label for="share-link">Or copy the link and paste it into any AI assistant with web access, with your own question.</label>
     <div class="link-row">
       <input id="share-link" type="text" value="https://github.com/AgrDataSci/maniva" readonly>
       <button type="button" class="btn" data-copy="#share-link">Copy link</button>
     </div>
-    <ol class="hero-steps">
-      <li>Copy the link</li>
-      <li>Paste it into your AI assistant</li>
-      <li>Ask your question</li>
-    </ol>
-    <p class="hero-example">For example, ask “Which trials and datasets exist for my crop?”</p>
     <p class="copy-status" role="status" aria-live="polite"></p>
   </div>
-
-  <p class="lede">Agricultural research leaves papers, protocols, data and code in separate places, and using them takes someone who already knows where to look. maniva links and documents them, so anyone, and any AI assistant, can use them without that insider.</p>
+  <p class="see-below"><a href="#answer">See a real answer below</a></p>
 </section>
 
-<section id="example" class="story" aria-labelledby="story-title">
+<section id="answer" class="answer" aria-labelledby="answer-title">
   <div class="section-head">
-    <h2 id="story-title">One question, before and after maniva</h2>
-    <p>A bean breeder asks</p>
-    <p class="story-q">Which varieties do farmers prefer, and how sure are we?</p>
+    <h2 id="answer-title">One question, one real answer</h2>
+    <p>This is what an assistant gives back when it follows maniva. The numbers were computed from the trial data on 16 December 2026, not written from memory. The numbered notes show where each part comes from.</p>
   </div>
 
-  <div class="story-paths">
-    <article class="path path-before" aria-labelledby="path-before-title">
-      <h3 id="path-before-title">Before maniva</h3>
-      <p class="path-time">Missing</p>
-      <p>The answer was not in one place, and often not anywhere. Methods were hard to assess, and metadata and context were missing. The most important piece, linking trials with each other and with climate and soil, never existed.</p>
-      <p>Asked the same question, an AI assistant had nothing to draw on and gave a generic or invented answer.</p>
+  <div class="chat">
+    <p class="chat-q">Which bean varieties do farmers in Nicaragua prefer, and how sure are we?</p>
+
+    <div class="chat-body">
+      <article class="chat-a" aria-label="Answer">
+        <p><span class="ref" aria-describedby="n1">1</span> In the 2015 to 2016 trial run by CATIE in Nicaragua, 484 farmers each grew three of ten bean varieties and ranked them for overall performance at the end of the season.</p>
+        <p><span class="ref" aria-describedby="n2">2</span> INTA Fuerte Sequia and INTA Centro Sur come out on top. Each lands in the top three in about four of five resamples (81% and 77%). Neither clearly beats INTA Rojo, a variety released in five countries, because their 95% intervals cross zero. Only Tolupan Rojo falls clearly behind.</p>
+        <p><span class="ref" aria-describedby="n3">3</span> The differences are small (McFadden R² 0.01, p = 0.03). Recommend a group of leading varieties, not a single winner.</p>
+        <figure class="chat-fig">
+          <img src="examples/bean-nicaragua-preference.png" width="1267" height="782" alt="Dot plot of preference for ten bean varieties relative to INTA Rojo, with 95% intervals. INTA Fuerte Sequia and INTA Centro Sur lead, but their intervals overlap zero. Tolupan Rojo is the only variety clearly below. Test varieties in teal, INTA Rojo as reference in orange.">
+          <figcaption>Drawn by the assistant from the trial data. Log-worth relative to INTA Rojo, with 95% intervals, n = 484 farmers.</figcaption>
+        </figure>
+        <p><span class="ref" aria-describedby="n4">4</span> The small average gaps hide a climate effect. A 2019 PNAS study by van Etten and colleagues showed that bean rankings in Nicaraguan tricot trials shift above 18.7 °C maximum night temperature, where heat-tolerant varieties beat the local one.</p>
+        <p><span class="ref" aria-describedby="n5">5</span> Next step. Link each farm's night temperatures to its ranking, to see where each leading variety fits best.</p>
+      </article>
+
+      <ol class="notes" aria-label="Where each part comes from">
+        <li id="n1"><span class="chip chip-data">Data</span> tricot-data v1.9.0, trial 7d6e9b2d479v. Farm list, variety names and release names come from the trial file. 484 of 704 farms gave an overall ranking.</li>
+        <li id="n2"><span class="chip chip-analysis">Analysis</span> The variety ranking use case of tricot-analysis-workflows, a Plackett-Luce model with 200 resamples. Run in Python with pyPlackettLuce 0.4.5.0 and pygosset 2.0.1.0 after the check against R passed.</li>
+        <li id="n3"><span class="chip chip-analysis">Analysis</span> The ranking decision record. When gaps are small, name a group of top varieties rather than a strict order.</li>
+        <li id="n4"><span class="chip chip-knowledge">Knowledge base</span> The card on van Etten et al. 2019, PNAS, doi 10.1073/pnas.1813720116, credited to the people behind it.</li>
+        <li id="n5"><span class="chip chip-data">Data</span> <span class="chip chip-analysis">Analysis</span> Night temperature for any farm from environment-data, analysed with the climate use case.</li>
+      </ol>
+    </div>
+
+    <details class="opened">
+      <summary>Files the assistant opened</summary>
+      <ul>
+        <li>maniva, SKILL.md</li>
+        <li>tricot-data, release v1.9.0, plots, sites and variables tables, and datasets.csv</li>
+        <li>tricot-analysis-workflows, use-cases/which-varieties-do-participants-prefer and decisions/ranking.md</li>
+        <li>tricot-knowledge-base, papers/vanetten-2019-pnas.md</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="compare" class="compare" aria-labelledby="compare-title">
+  <div class="section-head">
+    <h2 id="compare-title">The same assistant, without maniva</h2>
+    <p>Same question, same assistant, with and without the maniva link.</p>
+  </div>
+  <div class="compare-cols">
+    <article class="side side-without" aria-labelledby="side-without-title">
+      <h3 id="side-without-title">Without maniva</h3>
+      <p class="placeholder-tag">Placeholder</p>
+      <p>The recorded answer from the maniva benchmark goes here, word for word, once the benchmark runs.</p>
     </article>
-    <article class="path path-with" aria-labelledby="path-with-title">
-      <h3 id="path-with-title">With maniva</h3>
-      <p class="path-time">In one place</p>
-      <p>She pastes one link into the AI assistant of her choice and asks the same question. Evidence, methods, metadata and integrated data sit in one place, so she gets an answer in minutes, with the sources cited and the R code to reproduce it.</p>
-      <ul class="path-parts">
-        <li><b>Data</b> <span>Farmer rankings from the common bean trials in tricot-data, linked to rainfall, temperature and soil for each site</span></li>
-        <li><b>Analysis</b> <span>The variety ranking use case, with how far apart the varieties are and how sure the order is</span></li>
-        <li><b>Knowledge base</b> <span>Published findings, credited to the people behind them</span></li>
-        <li><b>Protocols</b> <span>The survey, traits and metadata behind the trials</span></li>
+    <article class="side side-with" aria-labelledby="side-with-title">
+      <h3 id="side-with-title">With maniva</h3>
+      <ul class="gains">
+        <li>Names the trial, the farmers and the varieties it rests on</li>
+        <li>Computes the ranking and says how sure it is</li>
+        <li>Brings in the published evidence, credited to its authors</li>
+        <li>Shows the code and the files it opened</li>
+        <li>Suggests the next analysis</li>
       </ul>
     </article>
   </div>
+</section>
 
-  <div class="prompt-box story-try">
-    <div class="prompt-head">
-      <span id="try-label">Try it yourself</span>
-      <button type="button" class="btn btn-quiet" data-copy="#try-prompt">Copy prompt</button>
-    </div>
-    <pre id="try-prompt" aria-labelledby="try-label" tabindex="0">https://github.com/AgrDataSci/maniva
-Which common bean varieties do farmers prefer, and how sure are we?</pre>
-    <p class="copy-status" role="status" aria-live="polite"></p>
+<section id="ask" class="ask" aria-labelledby="ask-title">
+  <div class="section-head">
+    <h2 id="ask-title">Ask your own question</h2>
+    <p>Pick what you do, then open a question in your assistant with one click. Change the crop or the country to fit your work.</p>
   </div>
+
+  <div class="roles">
+    <div class="role-tabs" role="tablist" aria-label="Who is asking">
+      <button type="button" role="tab" id="tab-breeder" aria-controls="panel-breeder" aria-selected="true">Breeder</button>
+      <button type="button" role="tab" id="tab-trial" aria-controls="panel-trial" aria-selected="false" tabindex="-1">Trial team</button>
+      <button type="button" role="tab" id="tab-student" aria-controls="panel-student" aria-selected="false" tabindex="-1">Student</button>
+      <button type="button" role="tab" id="tab-seed" aria-controls="panel-seed" aria-selected="false" tabindex="-1">Seed systems</button>
+      <button type="button" role="tab" id="tab-funder" aria-controls="panel-funder" aria-selected="false" tabindex="-1">Funder</button>
+    </div>
+
+    <div class="role-panel" role="tabpanel" id="panel-breeder" aria-labelledby="tab-breeder">
+      <ul class="asks">
+        <li><p>Which traits drive farmers' preference for cassava in Nigeria?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which traits drive farmers' preference for cassava in Nigeria?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which traits drive farmers' preference for cassava in Nigeria?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+        <li><p>How does temperature change the ranking of bean varieties?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How does temperature change the ranking of bean varieties?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How does temperature change the ranking of bean varieties?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+        <li><p>Is my candidate variety a breakthrough product for its market?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Is my candidate variety a breakthrough product for its market?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Is my candidate variety a breakthrough product for its market?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+      </ul>
+    </div>
+    <div class="role-panel" role="tabpanel" id="panel-trial" aria-labelledby="tab-trial" hidden>
+      <ul class="asks">
+        <li><p>How many farms does a tricot trial need?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many farms does a tricot trial need?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many farms does a tricot trial need?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+        <li><p>Which survey questions and traits should my sweetpotato trial use?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which survey questions and traits should my sweetpotato trial use?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which survey questions and traits should my sweetpotato trial use?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+        <li><p>How do I plan a training workshop on tricot trial design?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How do I plan a training workshop on tricot trial design?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How do I plan a training workshop on tricot trial design?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+      </ul>
+    </div>
+    <div class="role-panel" role="tabpanel" id="panel-student" aria-labelledby="tab-student" hidden>
+      <ul class="asks">
+        <li><p>Which trials and datasets exist for sorghum?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which trials and datasets exist for sorghum?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which trials and datasets exist for sorghum?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+        <li><p>How do I link farmer rankings with rainfall data?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How do I link farmer rankings with rainfall data?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How do I link farmer rankings with rainfall data?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+        <li><p>How should I set up a reproducible analysis project for my thesis?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How should I set up a reproducible analysis project for my thesis?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How should I set up a reproducible analysis project for my thesis?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+      </ul>
+    </div>
+    <div class="role-panel" role="tabpanel" id="panel-seed" aria-labelledby="tab-seed" hidden>
+      <ul class="asks">
+        <li><p>Do women and men prefer different bean varieties in these trials?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Do women and men prefer different bean varieties in these trials?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Do women and men prefer different bean varieties in these trials?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+        <li><p>Which sweetpotato varieties do farmers in Ghana prefer for market and for home?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which sweetpotato varieties do farmers in Ghana prefer for market and for home?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which sweetpotato varieties do farmers in Ghana prefer for market and for home?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+      </ul>
+    </div>
+    <div class="role-panel" role="tabpanel" id="panel-funder" aria-labelledby="tab-funder" hidden>
+      <ul class="asks">
+        <li><p>How many tricot trials exist, for which crops and countries?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+        <li><p>What does the published evidence say tricot has changed for farmers and breeding programmes?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva What does the published evidence say tricot has changed for farmers and breeding programmes?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva What does the published evidence say tricot has changed for farmers and breeding programmes?" href="https://chatgpt.com/">ChatGPT</a></span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="ask-tip">maniva is tested with Claude and ChatGPT. Gemini and Copilot give weaker answers for now. <a href="use.html">Read the full guide</a></p>
 </section>
 
 <section class="holdings" aria-label="What maniva holds">
@@ -150,21 +234,11 @@ Which common bean varieties do farmers prefer, and how sure are we?</pre>
 <section id="layers" class="layers" aria-labelledby="layers-title">
   <div class="section-head">
     <h2 id="layers-title">Four layers, one entry point</h2>
-    <p>Each layer lives in its own repository, with its own version, licence and DOI. maniva routes each question to the layer that answers it. Pick a question to see the route.</p>
+    <p>Each layer lives in its own repository, with its own version, licence and DOI. maniva sends each question to the layers that answer it.</p>
   </div>
 
-  <div class="router">
-    <fieldset class="questions">
-      <legend>Questions people ask</legend>
-      <button type="button" class="q" aria-pressed="false" data-layers="knowledge">How many farms does a tricot trial need?</button>
-      <button type="button" class="q" aria-pressed="false" data-layers="protocols">Which survey questions and traits should my trial use?</button>
-      <button type="button" class="q" aria-pressed="false" data-layers="data">Which trials and datasets exist for my crop?</button>
-      <button type="button" class="q" aria-pressed="false" data-layers="analysis">How do I link farmer rankings with rainfall data?</button>
-      <button type="button" class="q" aria-pressed="false" data-layers="knowledge protocols data">How many farms do I need, and where can I see data from a similar trial?</button>
-      <button type="button" class="q" aria-pressed="false" data-layers="knowledge data analysis">How should I analyse trials of my crop?</button>
-    </fieldset>
-
-    <ol class="layer-list" aria-live="polite">
+  <div class="layer-wrap">
+    <ol class="layer-list">
       <li class="layer" data-layer="knowledge">
         <div class="layer-name">
           <h3>Knowledge base</h3>
@@ -224,27 +298,7 @@ Which common bean varieties do farmers prefer, and how sure are we?</pre>
       </li>
     </ol>
   </div>
-  <p class="route-note" role="status" aria-live="polite"></p>
   <p class="links-note">The layers connect through shared identifiers. A paper card names the dataset its findings rest on, a dataset names the protocol that produced it, and protocols and data share trait definitions from the Crop Ontology.</p>
-</section>
-
-<section id="use" class="use" aria-labelledby="use-title">
-  <h2 id="use-title">Use it in three steps</h2>
-  <dl class="ways">
-    <div>
-      <dt>Open an AI assistant that can read the web</dt>
-      <dd>Works best with assistants that can open several files from GitHub in one conversation, such as Claude with web access. Nothing to install, no account beyond your assistant.</dd>
-    </div>
-    <div>
-      <dt>Paste the maniva link with your question</dt>
-      <dd>Share <a href="https://github.com/AgrDataSci/maniva">github.com/AgrDataSci/maniva</a> and ask in the same message. The assistant finds the layer that answers it.</dd>
-    </div>
-    <div>
-      <dt>Check the source it cites</dt>
-      <dd>Every finding should name the paper, protocol or dataset behind it.</dd>
-    </div>
-  </dl>
-  <p class="use-more"><a class="btn-link" href="use.html">Read the full guide</a></p>
 </section>
 
 <section class="principles" aria-labelledby="principles-title">
@@ -347,6 +401,6 @@ Which common bean varieties do farmers prefer, and how sure are we?</pre>
   </div>
 </footer>
 
-<script src="main.js?v=10" defer></script>
+<script src="main.js?v=11" defer></script>
 </body>
 </html>
