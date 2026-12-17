@@ -161,7 +161,11 @@ main > section > h2, .head-row h2, .work-text h2 { font: 700 30px/1.2 var(--sans
 .dg-maniva .dg-title { color: var(--mint); font-size: 22px; }
 .dg-maniva p:not(.dg-title) { font-size: 15px; color: #e3eeea; }
 .dg-maniva code { color: var(--mint); }
-.dg-fan { width: 75%; height: 22px; border: 2px solid var(--mint-line); border-bottom: 0; border-radius: 6px 6px 0 0; }
+.dg-kb { width: 100%; border: 3px solid var(--green); border-radius: 8px; padding: 0 clamp(12px, 2vw, 24px) clamp(12px, 2vw, 24px); display: grid; gap: 0.9rem; }
+.dg-kb-head { background: var(--green); color: #fff; margin: 0 calc(-1 * clamp(12px, 2vw, 24px)); padding: 1rem 1.5rem; text-align: center; border-radius: 4px 4px 0 0; }
+.dg-kb-head .dg-title { color: var(--mint); font-size: 22px; }
+.dg-kb-head p:not(.dg-title) { font-size: 15px; color: #e3eeea; }
+.dg-kb-head code { color: var(--mint); }
 .dg-layers { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; align-items: stretch; }
 .dg-layers > li { background: var(--page); border-top: 4px solid var(--mint-line); padding: 0.9rem 1rem 1rem; }
 .dg-layers > li > p:not(.dg-title) { font-size: 14px; color: var(--ink-soft); margin-bottom: 0.4rem; }
@@ -173,7 +177,7 @@ main > section > h2, .head-row h2, .work-text h2 { font: 700 30px/1.2 var(--sans
 .dg-legend { font-size: 13px; color: var(--ink-soft); display: flex; align-items: center; gap: 0.4rem; justify-self: start; }
 .sw { display: inline-block; width: 1.1rem; height: 0.8rem; border: 1px dashed #b9b9b9; border-radius: 2px; margin-left: 0.6rem; }
 .sw.on { border: 1px solid var(--mint-line); background: #e3faf2; margin-left: 0; }
-@media (max-width: 900px) { .dg-layers { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dg-fan { width: 50%; } }
+@media (max-width: 900px) { .dg-layers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* The real answer */
 .chat { background: #fff; border: 1px solid #e6e6e6; padding: clamp(20px, 3vw, 40px); }

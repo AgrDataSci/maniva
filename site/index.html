@@ -105,22 +105,22 @@
 
 <section id="how" class="how" aria-labelledby="how-title">
   <h2 id="how-title">How it works</h2>
-  <p class="sub">One link connects your assistant to four layers. Each layer lives in its own repository, with its own version, licence and DOI.</p>
+  <p class="sub">One link connects your assistant to the knowledge base. Its four layers each live in their own repository, with their own version, licence and DOI.</p>
 
-  <div class="diagram" role="img" aria-label="Your AI assistant reads the maniva link. maniva's main skill routes each question to four layers: knowledge base, protocols, data and analysis. Data covers on-farm testing and environmental data, with breeding, agronomy and socio-economic data under development. Shared keys on what, where and when connect the layers. Analysis delivers use cases, packages, a project template and reports.">
+  <div class="diagram" role="img" aria-label="Your AI assistant reads the maniva link. maniva is the knowledge base, and its main skill routes each question to four layers: evidence, protocols, data and analysis. Data covers on-farm testing and environmental data, with breeding, agronomy and socio-economic data under development. Shared keys on what, where and when connect the layers. Analysis delivers use cases, packages, a project template and reports.">
     <div class="dg-assistant">
       <p class="dg-title">Your AI assistant</p>
       <p>Claude, ChatGPT and others</p>
     </div>
     <div class="dg-arrow" aria-hidden="true">&#8597;</div>
-    <div class="dg-maniva">
-      <p class="dg-title">maniva</p>
-      <p>One entry point. Its main skill, <code>SKILL.md</code>, sends each question to the layers that answer it.</p>
-    </div>
-    <div class="dg-fan" aria-hidden="true"></div>
+    <div class="dg-kb">
+      <div class="dg-kb-head">
+        <p class="dg-title">maniva, the knowledge base</p>
+        <p>One entry point. Its main skill, <code>SKILL.md</code>, sends each question to the layers that answer it.</p>
+      </div>
     <ol class="dg-layers">
-      <li><p class="dg-title">Knowledge base</p><p>What we know</p>
-        <ul class="dg-outputs"><li>Verified publication cards</li><li>Topic map across crops</li><li>The people behind each finding</li></ul>
+      <li><p class="dg-title">Evidence</p><p>What we know</p>
+        <ul class="dg-outputs"><li>Peer-reviewed papers</li><li>Curated grey literature</li><li>The people behind each finding</li></ul>
       </li>
       <li><p class="dg-title">Protocols</p><p>How we do it</p>
         <ul class="dg-outputs"><li>Procedures and surveys</li><li>Traits from the Crop Ontology</li><li>Training workshop</li></ul>
@@ -145,7 +145,8 @@
         </ul>
       </li>
     </ol>
-    <p class="dg-keys"><b>Shared keys</b> on what, where and when link the layers. A paper card names its dataset, a dataset names its protocol, and traits come from the Crop Ontology.</p>
+    <p class="dg-keys"><b>Shared keys</b> on what, where and when link the layers. An evidence card names its dataset, a dataset names its protocol, and traits come from the Crop Ontology.</p>
+    </div>
     <p class="dg-legend"><span class="sw on"></span> Available <span class="sw"></span> Under development</p>
   </div>
 </section>
@@ -172,7 +173,7 @@
         <li><span class="tag">Data</span> tricot-data v1.9.0, trial 7d6e9b2d479v. Farm list, variety names and release names come from the trial file. 484 of 704 farms gave an overall ranking.</li>
         <li><span class="tag">Analysis</span> The variety ranking use case of tricot-analysis-workflows, a Plackett-Luce model with 200 resamples. Run in Python with pyPlackettLuce 0.4.5.0 and pygosset 2.0.1.0 after the check against R passed.</li>
         <li><span class="tag">Analysis</span> The ranking decision record. When gaps are small, name a group of top varieties rather than a strict order.</li>
-        <li><span class="tag tag-pink">Knowledge base</span> The card on van Etten et al. 2019, PNAS, doi 10.1073/pnas.1813720116, credited to the people behind it.</li>
+        <li><span class="tag tag-pink">Evidence</span> The card on van Etten et al. 2019, PNAS, doi 10.1073/pnas.1813720116, credited to the people behind it.</li>
         <li><span class="tag">Data</span> <span class="tag">Analysis</span> Night temperature for any farm from environment-data, analysed with the climate use case.</li>
       </ol>
     </div>
@@ -240,13 +241,13 @@
 
 <section id="layers" class="layers" aria-labelledby="layers-title">
   <h2 id="layers-title">Data sources</h2>
-  <p class="sub">Four layers, one entry point. Every layer can also be used on its own.</p>
+  <p class="sub">Together, the four layers are the knowledge base. maniva is the one entry point, and every layer can also be used on its own.</p>
 
   <article class="area">
     <div class="area-text">
-      <h3>Knowledge base</h3>
+      <h3>Evidence</h3>
       <p class="area-q">What does the published evidence say?</p>
-      <p>Verified cards on the open-access tricot literature. Findings carry their primary citation and the people behind them.</p>
+      <p>Verified cards on peer-reviewed papers and curated grey literature on tricot. Findings carry their primary citation and the people behind them.</p>
       <p class="area-meta"><span translate="no" data-count="knowledge.summaries">72</span> publication summaries, <span translate="no" data-count="knowledge.topics">16</span> topics, <span translate="no" data-count="knowledge.crops">13</span> crops. Active, assistant guide ready.</p>
       <ul class="tags"><li><a href="https://github.com/AgrDataSci/tricot-knowledge-base">tricot-knowledge-base</a></li></ul>
     </div>
