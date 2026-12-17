@@ -218,7 +218,6 @@
     "Student": "Étudiant",
     "Trust": "Confiance",
     "The evidence is open. Finding it is the hard part.": "Les résultats sont ouverts. Le plus dur, c’est de les trouver.",
-    "You have a decision to make. Which varieties to scale. Which lines to advance. How to plan a trial. Paste one maniva link into your AI assistant and ask your question. The answer comes from the trial data, and every statement shows its source.": "Vous avez une décision à prendre. Quelles variétés diffuser. Quelles lignées faire avancer. Comment planifier un essai. Collez un lien maniva dans votre assistant d’IA et posez votre question. La réponse vient des données d’essais, et chaque affirmation indique sa source.",
     "The problem": "Le problème",
     "The trial data, the methods and the papers are all published. But they sit in different places, and nothing links them.": "Les données d’essais, les méthodes et les articles sont tous publiés. Mais ils sont dispersés, et rien ne les relie.",
     "The pieces sit apart": "Les pièces sont dispersées",
@@ -247,6 +246,7 @@
     "Studying climate and farmer preference. Needs to link rankings with rainfall.": "Étudie le climat et la préférence des agriculteurs. Doit relier les classements à la pluie.",
     "Open agricultural research is hard to find and link. maniva connects papers, protocols, data and code, so your AI assistant answers from the sources.": "La recherche agricole ouverte est difficile à trouver et à relier. maniva relie articles, protocoles, données et code, pour que votre assistant d’IA réponde à partir des sources.",
     "maniva starts with tricot, where each farmer tests three options and ranks them, with weather and soil data for every site. It does not stop there. Agronomy data from CAROB and socio-economic data from RHOMIS come next.": "maniva commence par tricot, où chaque agriculteur teste trois options et les classe, avec des données de météo et de sol pour chaque site. Il ne s’arrête pas là. Les données agronomiques de CAROB et socio-économiques de RHOMIS arrivent ensuite.",
-    "Agronomy (CAROB)": "Agronomie (CAROB)"
+    "Agronomy (CAROB)": "Agronomie (CAROB)",
+    "You have a decision to make. Which varieties to scale. Which practices pay off on which soils. Which households a new technology reaches. Paste one maniva link into your AI assistant and ask your question. The answer comes from the data, and every statement shows its source.": "Vous avez une décision à prendre. Quelles variétés diffuser. Quelles pratiques sont rentables sur quels sols. Quels ménages une nouvelle technologie atteint. Collez un lien maniva dans votre assistant d’IA et posez votre question. La réponse vient des données, et chaque affirmation indique sa source."
   }
 }
