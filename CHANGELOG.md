@@ -8,6 +8,7 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ### Changed
 
+- The website moves to its own address, [maniva.cgiar.org](https://maniva.cgiar.org/), in place of agrdatasci.github.io/maniva (17 Dec 2026). GitHub Pages still serves it, and the old address redirects to the new one. `BASE_URL` in `tools/build-site.py`, the share links of the pages, `README.md`, `CITATION.cff` and `.zenodo.json` carry the new address, and the `pages` workflow records the one-time domain setup.
 - `SKILL.md`, rule 13 of `AGENTS.md` and `llms.txt` fetch the tricot-data Parquet tables from the latest release (`releases/latest/download/`) instead of the rolling `dev` pre-release, from tricot-data v1.9.0 on (14 Dec 2026). Answers state the release version they read and cite the concept DOI, so the maniva benchmark runs on a fixed version of the data.
 - `.zenodo.json` links tricot-knowledge-base by its concept DOI, [10.5281/zenodo.25207171](https://doi.org/10.5281/zenodo.25207171), as a dataset, in place of its repository link, after its first release, v1.0.0 (14 Dec 2026).
 - The routing table of `SKILL.md` sends analysis questions to the `SKILL.md` of tricot-analysis-workflows and then its `AGENTS.md` for the rules, in place of a fallback written before that layer had a skill. `README.md` and `llms.txt` say that every use case but one carries a Python translation, since the ratings use case has none yet (14 Dec 2026).
