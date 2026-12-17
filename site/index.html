@@ -102,7 +102,7 @@
     <li><h3>One link</h3><p>It shows your assistant where everything is and how it connects.</p></li>
     <li><h3>A source for every statement</h3><p>A paper, a protocol or a dataset, with a link you can open.</p></li>
     <li><h3>Numbers from the data</h3><p>The assistant runs the analysis and shows its code. If maniva has no answer, it says so.</p></li>
-    <li><h3>On-farm testing is the first use case</h3><p>maniva starts with tricot, where each farmer tests three options and ranks them, with weather and soil data for every site. It does not stop there. Agronomy data from CAROB and socio-economic data from RHOMIS come next.</p></li>
+    <li><h3>On-farm testing is the first use case</h3><p>maniva starts with tricot, where each farmer tests three options and ranks them, with weather and soil data for every site. It does not stop there. Household surveys from RHoMIS and tree measurements from farms are in, and agronomy data from CAROB come next.</p></li>
   </ul>
 
   <h3 class="stats-title">What is inside</h3>
@@ -120,7 +120,7 @@
   <p class="lead">maniva is an open, AI-ready knowledge infrastructure for agricultural research. It combines open and FAIR research assets with reusable AI skills, so AI assistants can access, interpret and analyse scientific knowledge in a transparent, traceable and reproducible way.</p>
   <p class="sub">One link connects your assistant to the knowledge base. Its four layers each live in their own repository, with their own version, licence and DOI.</p>
 
-  <div class="diagram" role="img" aria-label="Your AI assistant reads the maniva link. maniva is the knowledge base, and its main skill routes each question to four layers: evidence, protocols, data and analysis. Data covers on-farm testing and environmental data, with breeding, agronomy and socio-economic data under development. Shared keys on what, where and when connect the layers. Analysis delivers use cases, packages, a project template and reports.">
+  <div class="diagram" role="img" aria-label="Your AI assistant reads the maniva link. maniva is the knowledge base, and its main skill routes each question to four layers: evidence, protocols, data and analysis. Data covers on-farm testing, environmental, socio-economic and tree data, with breeding and agronomy data under development. Shared keys on what, where and when connect the layers. Analysis delivers use cases, packages, a project template and reports.">
     <div class="dg-assistant">
       <p class="dg-title">Your AI assistant</p>
       <p>Claude, ChatGPT and others</p>
@@ -143,9 +143,10 @@
         <ul class="dg-domains">
           <li class="on">On-farm testing (tricot)</li>
           <li class="on">Environmental (CHIRPS, CHIRTS, soil)</li>
+          <li class="on">Socio-economic (RHoMIS)</li>
+          <li class="on">Trees (farms and forests)</li>
           <li>Breeding</li>
           <li>Agronomy (CAROB)</li>
-          <li>Socio-economic (RHOMIS)</li>
         </ul>
       </li>
       <li class="dg-analysis">
@@ -281,9 +282,9 @@
     <div class="area-text">
       <h3>Data</h3>
       <p class="area-q">What did the trials find?</p>
-      <p>Harmonized trial data, one file per trial, archived on Zenodo under CC0, plus daily weather, elevation and soil for any site.</p>
+      <p>Harmonized trial data, one file per trial, archived on Zenodo under CC0, plus daily weather, elevation and soil for any site, household surveys that show who farms around it, and trees measured on farms.</p>
       <p class="area-meta"><span translate="no" data-count="data.trials">511</span> field trials, <span translate="no" data-count="data.crops">41</span> crops, <span translate="no" data-count="data.countries">20</span> countries. Available, assistant guide planned.</p>
-      <ul class="tags"><li><a href="https://github.com/AgrDataSci/tricot-data">tricot-data</a></li><li><a href="https://github.com/AgrDataSci/environment-data">environment-data</a></li></ul>
+      <ul class="tags"><li><a href="https://github.com/AgrDataSci/tricot-data">tricot-data</a></li><li><a href="https://github.com/AgrDataSci/environment-data">environment-data</a></li><li><a href="https://github.com/AgrDataSci/socioeconomic-data">socioeconomic-data</a></li><li><a href="https://github.com/AgrDataSci/tree-data">tree-data</a></li></ul>
     </div>
     <figure class="area-photo"><img src="photos/data-bean-field-records.jpg" alt="A field worker records observations in a bean field" width="1400" height="930" loading="lazy"><figcaption class="credit">Photo: CIAT/Neil Palmer</figcaption></figure>
   </article>
