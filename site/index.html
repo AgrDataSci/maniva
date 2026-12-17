@@ -53,8 +53,8 @@
       <h1 id="hero-title">An open commons for agricultural research</h1>
       <p class="hero-def">maniva gives your AI assistant the papers, protocols, trial data and analysis code behind agricultural research, so its answers are transparent, traceable and reproducible.</p>
       <div class="ask-buttons">
-        <a class="btn-mint" data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which bean varieties do farmers in Nicaragua prefer, and how sure are we?" href="https://claude.ai/new">Ask in Claude <span aria-hidden="true">&rarr;</span></a>
-        <a class="btn-mint" data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which bean varieties do farmers in Nicaragua prefer, and how sure are we?" href="https://chatgpt.com/">Ask in ChatGPT <span aria-hidden="true">&rarr;</span></a>
+        <a class="btn-mint" data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which new groundnut varieties should we scale in Tanzania, and in which zones?" href="https://claude.ai/new">Ask in Claude <span aria-hidden="true">&rarr;</span></a>
+        <a class="btn-mint" data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which new groundnut varieties should we scale in Tanzania, and in which zones?" href="https://chatgpt.com/">Ask in ChatGPT <span aria-hidden="true">&rarr;</span></a>
       </div>
       <p class="ask-note">Opens your assistant with the maniva link and a real question already typed. Sign in if it asks, then send.</p>
       <div class="link-field">
@@ -67,9 +67,9 @@
       </div>
     </div>
     <a class="hero-visual" href="#answer" aria-label="See the full answer">
-      <p class="hv-q">Which bean varieties do farmers in Nicaragua prefer, and how sure are we?</p>
-      <img src="examples/bean-nicaragua-preference.png" width="1267" height="782" alt="Preference for ten bean varieties relative to INTA Rojo, with 95% intervals, computed from 484 farmers' rankings.">
-      <p class="hv-cap">A real answer, computed from 484 farmers' rankings. <span>See the full answer <span aria-hidden="true">&darr;</span></span></p>
+      <p class="hv-q">Which new groundnut varieties should we scale in Tanzania, and in which zones?</p>
+      <img src="examples/groundnut-tanzania-release-zones.png" width="1345" height="697" alt="Probability that farmers prefer four recent groundnut releases over the check Mnanje 2009, for all zones and for each zone, computed from 1,186 farmers' rankings.">
+      <p class="hv-cap">A real answer, computed from 1,186 farmers' rankings. <span>See the full answer <span aria-hidden="true">&darr;</span></span></p>
     </a>
   </div>
 </section>
@@ -153,37 +153,40 @@
 
 <section id="answer" class="answer" aria-labelledby="answer-title">
   <h2 id="answer-title">One question, one real answer</h2>
-  <p class="sub">This is what an assistant gives back when it follows maniva. The numbers were computed from the trial data on 16 December 2026, not written from memory. The numbered notes show where each part comes from.</p>
+  <p class="sub">This is what an assistant gives back when it follows maniva. The numbers were computed from the trial data on 17 December 2026, not written from memory. The numbered notes show where each part comes from.</p>
 
   <div class="chat">
-    <p class="chat-q">Which bean varieties do farmers in Nicaragua prefer, and how sure are we?</p>
+    <p class="chat-q">Which new groundnut varieties should we scale in Tanzania, and in which zones?</p>
     <div class="chat-body">
       <article class="chat-a" aria-label="Answer">
-        <p><span class="ref">1</span> In the 2015 to 2016 trial run by CATIE in Nicaragua, 484 farmers each grew three of ten bean varieties and ranked them for overall performance at the end of the season.</p>
-        <p><span class="ref">2</span> INTA Fuerte Sequia and INTA Centro Sur come out on top. Each lands in the top three in about four of five resamples (81% and 77%). Neither clearly beats INTA Rojo, a variety released in five countries, because their 95% intervals cross zero. Only Tolupan Rojo falls clearly behind.</p>
-        <p><span class="ref">3</span> The differences are small (McFadden R² 0.01, p = 0.03). Recommend a group of leading varieties, not a single winner.</p>
+        <p><span class="ref">1</span> TARI ran tricot trials with farmers across Tanzania for five seasons, from 2021 to 2024-25. 1,186 farmers each ranked a few of the 56 genotypes tested for overall preference, against the check Mnanje 2009.</p>
+        <p><span class="ref">2</span> Of the four recent releases, farmers prefer TARIKA 2 over Mnanje 2009 in 62% of comparisons (58 farmers) and Naliendele 2016 in 58% (128 farmers). TARIKA 1 and Tanzanut 2016 are on par with the check.</p>
+        <p><span class="ref">3</span> Each variety has its zone. In the Central zone all four beat the check, TARIKA 2 at 0.88. Naliendele 2016 leads in the Southern highlands (0.66). In the Southern zone, Mnanje 2009 remains the variety to beat. A tree model on season and zone finds no significant split yet, so read the zones as a lead to confirm.</p>
         <figure class="chat-fig">
-          <img src="examples/bean-nicaragua-preference.png" width="1267" height="782" alt="Dot plot of preference for ten bean varieties relative to INTA Rojo, with 95% intervals. INTA Fuerte Sequia and INTA Centro Sur lead, but their intervals overlap zero. Tolupan Rojo is the only variety clearly below. Test varieties in teal, INTA Rojo as reference in orange.">
-          <figcaption>Drawn by the assistant from the trial data. Log-worth relative to INTA Rojo, with 95% intervals, n = 484 farmers.</figcaption>
+          <img src="examples/groundnut-tanzania-release-zones.png" width="1345" height="697" alt="Heatmap of the probability that farmers prefer each of four recent groundnut releases over Mnanje 2009, for all zones and for the Central, Southern highlands, Southern and Western zones, with the number of farmers in each cell. TARIKA 2 reaches 0.88 in Central, Naliendele 2016 0.66 in the Southern highlands, and no release passes 0.5 in the Southern zone.">
+          <figcaption>Drawn by the assistant from the trial data. Probability of being preferred over Mnanje 2009, with the number of farmers who ranked each variety. Blue is above the check, red below.</figcaption>
         </figure>
-        <p><span class="ref">4</span> The small average gaps hide a climate effect. A 2019 PNAS study by van Etten and colleagues showed that bean rankings in Nicaraguan tricot trials shift above 18.7 °C maximum night temperature, where heat-tolerant varieties beat the local one.</p>
-        <p><span class="ref">5</span> Next step. Link each farm's night temperatures to its ranking, to see where each leading variety fits best.</p>
+        <p><span class="ref">4</span> Farmers choose on grain colour (Kendall tau 0.69), marketability (0.66) and grain size (0.62) more than on yield (0.45). Against the product profile, every release falls short of the check on at least one essential trait. TARIKA 1 and 2 have smaller grain, and Naliendele 2016 ranks below the check on maturity.</p>
+        <p><span class="ref">5</span> The published evidence agrees. Daudi and colleagues (2026) found the same top traits for women and men, and market intelligence puts the largest trade segment, small and medium tan for peanut butter, mainly in Dodoma, in the Central zone.</p>
+        <p><span class="ref">6</span> Recommendation. Scale TARIKA 2 in the Central zone first, and Naliendele 2016 in the Southern highlands. Keep grain size and colour in selection for the next lines, and add farmers per zone next season to confirm. Farmer rankings guide the seed plan alongside station yield data, not in place of it.</p>
       </article>
       <ol class="notes" aria-label="Where each part comes from">
-        <li><span class="tag">Data</span> tricot-data v1.9.0, trial 7d6e9b2d479v. Farm list, variety names and release names come from the trial file. 484 of 704 farms gave an overall ranking.</li>
-        <li><span class="tag">Analysis</span> The variety ranking use case of tricot-analysis-workflows, a Plackett-Luce model with 200 resamples. Run in Python with pyPlackettLuce 0.4.5.0 and pygosset 2.0.1.0 after the check against R passed.</li>
-        <li><span class="tag">Analysis</span> The ranking decision record. When gaps are small, name a group of top varieties rather than a strict order.</li>
-        <li><span class="tag tag-pink">Evidence</span> The card on van Etten et al. 2019, PNAS, doi 10.1073/pnas.1813720116, credited to the people behind it.</li>
-        <li><span class="tag">Data</span> <span class="tag">Analysis</span> Night temperature for any farm from environment-data, analysed with the climate use case.</li>
+        <li><span class="tag">Data</span> tricot-data, the five TARI groundnut trials, CC0. Data by TARI, as packaged in the analysis use case.</li>
+        <li><span class="tag">Analysis</span> The use case "Does this variety fit the product profile?" of tricot-analysis-workflows. Run in Python with pyPlackettLuce 0.4.5.0 and pygosset 2.0.1.0 after the check against R passed.</li>
+        <li><span class="tag">Analysis</span> Plackett-Luce models per zone, and a Plackett-Luce tree on season and zone for 1,178 farmers with a known zone.</li>
+        <li><span class="tag">Analysis</span> Kendall tau between each trait and overall preference, and the product-profile screen with GloMIP profile TPP00420.</li>
+        <li><span class="tag tag-pink">Evidence</span> Cards on Daudi et al. 2026, Food and Energy Security, doi 10.1002/fes3.70228, and Rutsaert et al. 2023, CIMMYT, hdl 10883/22773.</li>
+        <li><span class="tag">Protocols</span> The tricot-workshop session "From results to decisions", which turns the same evidence into breeding, seed and scaling decisions.</li>
       </ol>
     </div>
     <details class="opened">
       <summary>Files the assistant opened</summary>
       <ul>
         <li>maniva, SKILL.md</li>
-        <li>tricot-data, release v1.9.0, plots, sites and variables tables, and datasets.csv</li>
-        <li>tricot-analysis-workflows, use-cases/which-varieties-do-participants-prefer and decisions/ranking.md</li>
-        <li>tricot-knowledge-base, papers/vanetten-2019-pnas.md</li>
+        <li>tricot-data, datasets.csv, the TARI groundnut trials</li>
+        <li>tricot-analysis-workflows, use-cases/does-this-variety-fit-the-product-profile, its data and Python translation</li>
+        <li>tricot-knowledge-base, papers/daudi-2026-fes.md and papers/rutsaert-2023-cimmyt.md</li>
+        <li>tricot-workshop, slides/09-from-results-to-decisions.qmd</li>
       </ul>
     </details>
   </div>
@@ -203,8 +206,8 @@
     </li>
     <li>
       <p class="card-type">Breeder</p>
-      <h3>How does temperature change the ranking of bean varieties?</h3>
-      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How does temperature change the ranking of bean varieties?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How does temperature change the ranking of bean varieties?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
+      <h3>Which cowpea variety grows better in the dry conditions of Kano?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which cowpea variety grows better in the dry conditions of Kano?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which cowpea variety grows better in the dry conditions of Kano?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
     <li>
       <p class="card-type">Seed systems</p>
@@ -319,7 +322,6 @@
       <ul class="offers">
         <li><h3>Try maniva</h3><p>Ask real questions from your work and tell us where it helps and where it fails. You choose to stay anonymous, be acknowledged or join the project.</p><a class="btn-dark" href="use.html">Start testing <span aria-hidden="true">&rarr;</span></a></li>
         <li><h3>Contribute data</h3><p>Run tricot trials? Your data plug into the commons for analysis, advancement decisions and planning new trials, and you join the data paper as a co-author.</p><a class="btn-dark" href="https://forms.gle/2cK7tTxPFCQmq4AQ7">Propose your data <span aria-hidden="true">&rarr;</span></a></li>
-        <li><h3>Partner or fund</h3><p>Add a new domain, such as climate, household or agronomy data, or support the work in breeding programmes and national research systems.</p><a class="btn-dark" href="#team">Talk to the team <span aria-hidden="true">&rarr;</span></a></li>
       </ul>
     </div>
     <div class="work-tile tile-mint" aria-hidden="true"></div>
@@ -379,9 +381,8 @@
   <div class="partners-in">
     <p>maniva is developed by the Alliance of Bioversity International and CIAT with support from the CGIAR Digital Transformation Accelerator and the 1000FARMS team.</p>
     <div class="partners" role="group" aria-label="Partners">
-      <img src="partners/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" class="logo-wide" width="401" height="139">
-      <img src="partners/cgiar-digital-transformation.png" alt="CGIAR Digital Transformation" class="logo-dt" width="1117" height="240">
-      <img src="partners/1000farms.png" alt="1000FARMS" class="logo-tall" width="174" height="240">
+      <img src="partners/alliance-bioversity-ciat.png" alt="Alliance of Bioversity International and CIAT" class="logo-wide" width="451" height="240">
+      <img src="partners/cgiar-digital-transformation.png" alt="CGIAR Digital Transformation" class="logo-dt" width="841" height="290">
     </div>
   </div>
 </div>
