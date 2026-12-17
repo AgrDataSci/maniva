@@ -49,7 +49,7 @@ The same link keeps working as layers are added. Every skill is plain markdown, 
 
 ## The repositories
 
-tricot (triadic comparison of technology options) is the first domain. Since 2011 it has produced on-farm trial data on more than 30 crops in more than 25 countries, standard operating procedures in several languages and a body of peer-reviewed evidence. Environment data are available too. Daily rainfall (CHIRPS), temperature (CHIRTS, AgERA5), elevation and soil (SoilGrids) can be fetched for any point, for use with tricot trials or on their own. Socioeconomic data are available as well. Household surveys, starting with RHoMIS, describe who farms around a trial site or any other place. Further domains join as they meet the same standards.
+tricot (triadic comparison of technology options) is the first domain. Since 2011 it has produced on-farm trial data on more than 30 crops in more than 25 countries, standard operating procedures in several languages and a body of peer-reviewed evidence. Environment data are available too. Daily rainfall (CHIRPS), temperature (CHIRTS, AgERA5), elevation and soil (SoilGrids) can be fetched for any point, for use with tricot trials or on their own. Socioeconomic data are available as well. Household surveys, starting with RHoMIS, describe who farms around a trial site or any other place. Tree data have started too, with trees measured one by one on farms in Honduras and Nicaragua. Further domains join as they meet the same standards.
 
 Each layer lives in its own repository, with its own versions, license and DOI. This repository links them.
 
@@ -61,6 +61,7 @@ Each layer lives in its own repository, with its own versions, license and DOI. 
 | [tricot-data](https://github.com/AgrDataSci/tricot-data) | Data | Harmonized trial data in JSON and Parquet, archived on Zenodo | Available, skill available |
 | [environment-data](https://github.com/AgrDataSci/environment-data) | Data | Daily weather, elevation and soil properties for any point, from CHIRPS, CHIRTS, AgERA5, Copernicus DEM and SoilGrids, as agent skills | Active, skill available |
 | [socioeconomic-data](https://github.com/AgrDataSci/socioeconomic-data) | Data | Who farms around a place, from published household surveys redistributed as small tables, starting with RHoMIS (53,144 farm households in 33 countries), and household surveys of tricot trial participants linked to their trial sites. Each dataset keeps the credit and license of its producers. Agent skills match the households to trial sites or any other points | Active, skill available |
+| [tree-data](https://github.com/AgrDataSci/tree-data) | Data | Trees on farms and in forests, measured one tree at a time and followed over the years. The first dataset holds permanent sample plots in coffee and cocoa agroforestry, silvopastoral systems and living fences of Honduras and Nicaragua, 2010 to 2014 (1,046 trees in 30 plots). Each dataset keeps its own license and is cited through its papers | Under construction, skill available |
 | [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) | Analysis | The team's analytical approaches, as curated use cases with decision records on methods and their limits, including how trial data link with climate, soil and other environmental data. R scripts are the source of truth, and every use case but one carries a Python translation checked against R | Active, skill available |
 | [gosset](https://github.com/AgrDataSci/gosset), [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools), [climatrends](https://github.com/AgrDataSci/climatrends), [chirps](https://github.com/AgrDataSci/chirps) and [ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis) | Analysis | The R packages the workflows run on, for ranking models, ClimMob data, climate indices and rainfall, plus the workflow behind ClimMob reports | Active, packages on CRAN, report workflow on GitHub |
 | [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset), [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) and [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools) | Analysis | Python ports of the R packages PlackettLuce, gosset, climatrends and ClimMobTools, for people and AI agents that cannot run R. Each mirrors its R package function by function and is tested against values computed in R | Experimental, installed from GitHub |
@@ -73,25 +74,25 @@ Each layer lives in its own repository, with its own versions, license and DOI. 
                                     maniva
                     (index of the layers, one entry point)
                                        │
-       ┌────────────────┬──────────────┴────┬───────────────────────────┐
-       │                │                   │                           │
-knowledge base      protocols             data                      analysis
- what we know     how we do it        what we found           how we reason with it
-                                            │                           │
-    ┌────────────┬───────────┬──────────────┼───────────────┐           │
-    │            │           │              │               │           │
- on-farm     breeding    agronomy     environmental  socio-economic     │
- testing                             CHIRPS, CHIRTS,     RHOMIS         │
- tricot                                   soil                          │
-available      under       under        available       available       │
-            development development                                     │
-    │            │           │              │               │           │
-    └────────────┴───────────┬──────────────┴───────────────┘           │
-                             │                                          │
-                        shared keys                                     │
-                     what, where, when                                  │
-                             │                                          │
-                             │              ┌───────────────┬───────────┴───┬───────────────┐
+       ┌────────────────┬──────────────┴────┬───────────────────────────────────────┐
+       │                │                   │                                       │
+knowledge base      protocols             data                                  analysis
+ what we know     how we do it        what we found                       how we reason with it
+                                            │                                       │
+    ┌────────────┬───────────┬──────────────┼───────────────┬────────────┐          │
+    │            │           │              │               │            │          │
+ on-farm     breeding    agronomy     environmental  socio-economic    trees        │
+ testing                             CHIRPS, CHIRTS,  RHoMIS, trial   farms and     │
+ tricot                                   soil          surveys        forests      │
+available      under       under        available       available     started       │
+            development development                                                 │
+    │            │           │              │               │            │          │
+    └────────────┴───────────┬──────────────┴───────────────┴────────────┘          │
+                             │                                                      │
+                        shared keys                                                 │
+                     what, where, when                                              │
+                             │                                                      │
+                             │              ┌───────────────┬───────────────┬───────┴───────┐
                              │              │               │               │               │
                              └────────► workflows       packages        template         reports
                                       use cases and    R, with       reproducible   technical and
@@ -100,7 +101,7 @@ available      under       under        available       available       │
 
 Each layer holds one repository per domain, and repositories are named by their domain, so the tricot repositories keep their names as other domains join. A domain adds a repository to a layer only when it has that kind of content, and most domains will add data and workflows alone.
 
-The data layer grows by domain. On-farm testing with tricot, environment data and socio-economic data are available today. Breeding and agronomy data are under development, and each will live in its own repository that also works on its own. The socio-economic layer redistributes published household surveys, so the credit and the license stay with the people who produced them. The domains connect through shared keys, what was tested, where and when. A fourth key for the participant or household is proposed. The analysis workflows hold the use cases that join the domains.
+The data layer grows by domain. On-farm testing with tricot, environment data and socio-economic data are available today, and tree data have started with a first dataset. Breeding and agronomy data are under development, and each will live in its own repository that also works on its own. The socio-economic layer redistributes published household surveys, so the credit and the license stay with the people who produced them. The tree layer publishes measurements of trees on farms and in forests, and each dataset is cited through the papers that first used it. The domains connect through shared keys, what was tested, where and when. A fourth key for the participant or household is proposed. The analysis workflows hold the use cases that join the domains.
 
 The key called what depends on a common identity for germplasm. The design, and the points open for discussion with partners, are in [`docs/design/germplasm-integration.md`](docs/design/germplasm-integration.md). How the suite stays readable for AI assistants as the data grow, including a proposed agent layer of trial cards and CSV files, is in [`docs/design/agent-access-and-scale.md`](docs/design/agent-access-and-scale.md).
 

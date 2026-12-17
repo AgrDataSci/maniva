@@ -11,9 +11,10 @@ abstract: >-
   traits map to the Crop Ontology, and the open materials of the
   Experimental Design Workshop. The data layer holds harmonized tricot trial
   data, an environment layer that fetches daily weather, elevation and
-  soil properties for any point, and a socioeconomic layer that
+  soil properties for any point, a socioeconomic layer that
   redistributes published household surveys to describe who farms around a
-  place, for use with the trials or on their own.
+  place, and a tree layer with measurements of trees on farms and in
+  forests, for use with the trials or on their own.
   The analysis layer holds curated workflows with decision records, the R
   packages they run on and their Python ports for assistants that cannot
   run R, a template for reproducible projects and a report standard for
@@ -74,3 +75,5 @@ keywords:
   - agricultural data
   - AI agents
   - climate data
+  - household surveys
+  - agroforestry
