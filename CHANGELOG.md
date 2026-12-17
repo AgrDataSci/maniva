@@ -8,6 +8,7 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ### Changed
 
+- The hero photo sits in a frame of mint waves on the deep green, after a suggestion from Jacob van Etten, drawn for the site in its own colours (site/pattern/border-mint.svg). The hero now says maniva gives the assistant the evidence, not the papers, in line with the Evidence layer. The Spanish, French and Portuguese pages are complete again, with 120 new translations for every text added since the redesign, including image descriptions and the questions behind the ask buttons, and 71 old ones removed (17 Dec 2026).
 - The hero drops the small "Open commons" label above the title, which already says it (17 Dec 2026).
 - Photos from the field replace the pattern tiles in Data sources, one per layer, and a cassava photo joins "Why maniva", and a photo of many hands around a tray of bean varieties sits beside the hero text (17 Dec 2026). Each photo carries its credit, CIAT/Neil Palmer.
 - The home page hero drops the pattern frame and the chart beside it, after team feedback. The deep green panel now runs the full width with a larger title, since the same answer follows lower on the page. "Work with us" loses its empty green block and sets its two offers side by side, and the DOI in the citation is a link. Also fixes the header, which showed the light and the white maniva logo side by side in light mode (17 Dec 2026).
