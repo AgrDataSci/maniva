@@ -14,6 +14,7 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ### Changed
 
+- The credit line of the website names the Alliance of Bioversity International and CIAT and the CGIAR Digital Transformation Accelerator, and no longer the 1000FARMS team (17 Dec 2026).
 - "Contribute data" invites any data, from field trials, agronomy studies or household surveys, not only tricot trials (17 Dec 2026).
 - The hero names an agronomy and a socio-economic decision beside the variety one, which practices pay off on which soils and which households a new technology reaches, and says the answer comes from the data rather than only the trial data (17 Dec 2026).
 - The home page follows Jacob van Etten's rewrite. The hero opens with "The evidence is open. Finding it is the hard part." under the label "An open commons for agricultural research". New sections "The problem" and "What maniva changes" replace the overview, and the overview's definition of maniva moves to "How it works". "Who is it for" replaces the eight question cards with six people, each with their need and one question to ask. The page says on-farm testing is the first use case, with CAROB agronomy data and RHOMIS socio-economic data next, and the meta description is shorter. All new text is translated into Spanish, French and Portuguese (17 Dec 2026).
