@@ -103,6 +103,26 @@
     });
   });
 
+  // Section tabs: reading progress and the section in view
+  var subnav = document.querySelector(".subnav");
+  if (subnav) {
+    var bar = subnav.querySelector(".subnav-progress");
+    var links = Array.prototype.slice.call(subnav.querySelectorAll("a[href^='#']"));
+    var onScroll = function () {
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - window.innerHeight;
+      if (bar) bar.style.width = (max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0) + "%";
+      var here = null;
+      links.forEach(function (a) {
+        var sec = document.querySelector(a.getAttribute("href"));
+        if (sec && sec.getBoundingClientRect().top < 120) here = a;
+      });
+      links.forEach(function (a) { a.classList.toggle("is-here", a === here); });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
   // Home page counts from counts.json, deployed with the site. The numbers in the page are the fallback.
   if (document.querySelector("[data-count]")) {
     fetch(root + "counts.json")

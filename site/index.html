@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>maniva. An open commons for agricultural research</title>
-<meta name="description" content="maniva is an open commons for agricultural research. It links evidence, protocols, data and analysis so that people and AI assistants can use them together.">
+<meta name="description" content="maniva is an open, AI-ready knowledge infrastructure for agricultural research. It combines open, FAIR research assets with reusable AI skills, so AI assistants can find, interpret and analyse scientific knowledge in a transparent, traceable and reproducible way.">
 <meta property="og:title" content="maniva">
 <meta property="og:description" content="An open commons for agricultural research.">
 <meta property="og:image" content="https://maniva.cgiar.org/share-card.png">
@@ -18,8 +18,8 @@
 <link rel="icon" type="image/svg+xml" href="logo/maniva-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Noto+Serif:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=21">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -27,78 +27,155 @@
 
 <header class="top">
   <a class="wordmark" href="./" aria-label="maniva home">
-    <img class="wordmark-light" src="logo/maniva-mark.svg" alt="maniva" width="44" height="44">
-    <img class="wordmark-dark" src="logo/maniva-mark-reversed.svg" alt="" width="44" height="44">
+    <img src="logo/maniva-logo-horizontal.svg" alt="maniva" width="160" height="45">
   </a>
   <nav aria-label="Main">
     <a href="use.html">How to use</a>
-    <a href="#answer">Example</a>
     <a href="#layers">Data sources</a>
     <a href="#why">About</a>
   </nav>
 </header>
 
+<div class="banner">
+  <div class="banner-in">
+    <span class="tag-dark">Alpha</span>
+    <p>maniva is open for testing. Ask it real questions from your work and tell us where it helps and where it fails.</p>
+    <a class="btn-mint" href="https://forms.gle/iJqjqCWhWVify6mH6">Give feedback <span aria-hidden="true">&rarr;</span></a>
+  </div>
+</div>
+
 <main id="main">
 
-<section class="home">
-  <p class="home-brand">
-    <img class="wordmark-light" src="logo/maniva-logo-horizontal.svg" alt="maniva" width="640" height="181">
-    <img class="wordmark-dark" src="logo/maniva-logo-horizontal-reversed.svg" alt="" width="640" height="181">
-  </p>
-  <h1>An open commons for agricultural research</h1>
-  <p class="home-promise">Give your AI assistant one link, and it answers from real trial data, published evidence and checked analysis code, with every source named.</p>
-
-  <div class="ask-now">
-    <p class="ask-label">Try it now with a real question</p>
-    <div class="ask-buttons">
-      <a class="btn btn-ask" data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which bean varieties do farmers in Nicaragua prefer, and how sure are we?" href="https://claude.ai/new">Ask in Claude</a>
-      <a class="btn btn-ask" data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which bean varieties do farmers in Nicaragua prefer, and how sure are we?" href="https://chatgpt.com/">Ask in ChatGPT</a>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-in">
+    <div class="hero-panel">
+      <p class="kicker">Open commons</p>
+      <h1 id="hero-title">An open commons for agricultural research</h1>
+      <p class="hero-def">maniva gives your AI assistant the papers, protocols, trial data and analysis code behind agricultural research, so its answers are transparent, traceable and reproducible.</p>
+      <div class="ask-buttons">
+        <a class="btn-mint" data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which bean varieties do farmers in Nicaragua prefer, and how sure are we?" href="https://claude.ai/new">Ask in Claude <span aria-hidden="true">&rarr;</span></a>
+        <a class="btn-mint" data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which bean varieties do farmers in Nicaragua prefer, and how sure are we?" href="https://chatgpt.com/">Ask in ChatGPT <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <p class="ask-note">Opens your assistant with the maniva link and a real question already typed. Sign in if it asks, then send.</p>
+      <div class="link-field">
+        <label for="share-link">Or copy the link into any AI assistant with web access, with your own question</label>
+        <div class="link-row">
+          <input id="share-link" type="text" value="https://github.com/AgrDataSci/maniva" readonly>
+          <button type="button" class="btn" data-copy="#share-link">Copy link</button>
+        </div>
+        <p class="copy-status" role="status" aria-live="polite"></p>
+      </div>
     </div>
-    <p class="ask-note">Opens your assistant with the maniva link and the question already typed. Sign in if it asks, then send.</p>
+    <a class="hero-visual" href="#answer" aria-label="See the full answer">
+      <p class="hv-q">Which bean varieties do farmers in Nicaragua prefer, and how sure are we?</p>
+      <img src="examples/bean-nicaragua-preference.png" width="1267" height="782" alt="Preference for ten bean varieties relative to INTA Rojo, with 95% intervals, computed from 484 farmers' rankings.">
+      <p class="hv-cap">A real answer, computed from 484 farmers' rankings. <span>See the full answer <span aria-hidden="true">&darr;</span></span></p>
+    </a>
   </div>
+</section>
 
-  <div class="link-field">
-    <label for="share-link">Or copy the link and paste it into any AI assistant with web access, with your own question.</label>
-    <div class="link-row">
-      <input id="share-link" type="text" value="https://github.com/AgrDataSci/maniva" readonly>
-      <button type="button" class="btn" data-copy="#share-link">Copy link</button>
-    </div>
-    <p class="copy-status" role="status" aria-live="polite"></p>
+<nav class="subnav" aria-label="On this page">
+  <div class="subnav-in">
+    <a href="#overview">Overview</a>
+    <a href="#how">How it works</a>
+    <a href="#answer">Example</a>
+    <a href="#ask">Ask a question</a>
+    <a href="#layers">Data sources</a>
+    <a href="#work">Work with us</a>
+    <a href="#team">Team</a>
+    <a href="#cite">Cite</a>
   </div>
-  <p class="see-below"><a href="#answer">See a real answer below</a></p>
+  <span class="subnav-progress" aria-hidden="true"></span>
+</nav>
+
+<section id="overview" class="overview" aria-labelledby="overview-title">
+  <h2 id="overview-title">Overview</h2>
+  <p class="lead">maniva is an open, AI-ready knowledge infrastructure for agricultural research. It combines open and FAIR research assets with reusable AI skills, so AI assistants can access, interpret and analyse scientific knowledge in a transparent, traceable and reproducible way.</p>
+  <p class="indent">Methods used to be hard to assess, data came without metadata or context, and nobody linked trial results with climate data and the published evidence. maniva puts all of it in one place. You use it through the AI assistant you already have, with one link.</p>
+
+  <h3 class="stats-title">What is inside</h3>
+  <ul class="stats">
+    <li><span class="num" translate="no" data-count="data.trials">511</span> <span class="lab">field trials with farmers, since <span translate="no" data-count="data.since">2011</span></span></li>
+    <li><span class="num" translate="no" data-count="data.crops">41</span> <span class="lab">crops</span></li>
+    <li><span class="num" translate="no" data-count="data.countries">20</span> <span class="lab">countries</span></li>
+    <li><span class="num" translate="no" data-count="knowledge.summaries">72</span> <span class="lab">verified publication summaries</span></li>
+    <li><span class="num" translate="no" data-count="analysis.use_cases">13</span> <span class="lab">question-based analysis use cases</span></li>
+  </ul>
+</section>
+
+<section id="how" class="how" aria-labelledby="how-title">
+  <h2 id="how-title">How it works</h2>
+  <p class="sub">One link connects your assistant to four layers. Each layer lives in its own repository, with its own version, licence and DOI.</p>
+
+  <div class="diagram" role="img" aria-label="Your AI assistant reads the maniva link. maniva's main skill routes each question to four layers: knowledge base, protocols, data and analysis. Data covers on-farm testing and environmental data, with breeding, agronomy and socio-economic data under development. Shared keys on what, where and when connect the layers. Analysis delivers use cases, packages, a project template and reports.">
+    <div class="dg-assistant">
+      <p class="dg-title">Your AI assistant</p>
+      <p>Claude, ChatGPT and others</p>
+    </div>
+    <div class="dg-arrow" aria-hidden="true">&#8597;</div>
+    <div class="dg-maniva">
+      <p class="dg-title">maniva</p>
+      <p>One entry point. Its main skill, <code>SKILL.md</code>, sends each question to the layers that answer it.</p>
+    </div>
+    <div class="dg-fan" aria-hidden="true"></div>
+    <ol class="dg-layers">
+      <li><p class="dg-title">Knowledge base</p><p>What we know</p>
+        <ul class="dg-outputs"><li>Verified publication cards</li><li>Topic map across crops</li><li>The people behind each finding</li></ul>
+      </li>
+      <li><p class="dg-title">Protocols</p><p>How we do it</p>
+        <ul class="dg-outputs"><li>Procedures and surveys</li><li>Traits from the Crop Ontology</li><li>Training workshop</li></ul>
+      </li>
+      <li class="dg-data">
+        <p class="dg-title">Data</p><p>What we found</p>
+        <ul class="dg-domains">
+          <li class="on">On-farm testing (tricot)</li>
+          <li class="on">Environmental (CHIRPS, CHIRTS, soil)</li>
+          <li>Breeding</li>
+          <li>Agronomy</li>
+          <li>Socio-economic (RHOMIS)</li>
+        </ul>
+      </li>
+      <li class="dg-analysis">
+        <p class="dg-title">Analysis</p><p>How we reason with it</p>
+        <ul class="dg-outputs">
+          <li>Use cases and decision records</li>
+          <li>R packages with Python ports</li>
+          <li>Reproducible FAIR project template</li>
+          <li>Technical and annual reports</li>
+        </ul>
+      </li>
+    </ol>
+    <p class="dg-keys"><b>Shared keys</b> on what, where and when link the layers. A paper card names its dataset, a dataset names its protocol, and traits come from the Crop Ontology.</p>
+    <p class="dg-legend"><span class="sw on"></span> Available <span class="sw"></span> Under development</p>
+  </div>
 </section>
 
 <section id="answer" class="answer" aria-labelledby="answer-title">
-  <div class="section-head">
-    <h2 id="answer-title">One question, one real answer</h2>
-    <p>This is what an assistant gives back when it follows maniva. The numbers were computed from the trial data on 16 December 2026, not written from memory. The numbered notes show where each part comes from.</p>
-  </div>
+  <h2 id="answer-title">One question, one real answer</h2>
+  <p class="sub">This is what an assistant gives back when it follows maniva. The numbers were computed from the trial data on 16 December 2026, not written from memory. The numbered notes show where each part comes from.</p>
 
   <div class="chat">
     <p class="chat-q">Which bean varieties do farmers in Nicaragua prefer, and how sure are we?</p>
-
     <div class="chat-body">
       <article class="chat-a" aria-label="Answer">
-        <p><span class="ref" aria-describedby="n1">1</span> In the 2015 to 2016 trial run by CATIE in Nicaragua, 484 farmers each grew three of ten bean varieties and ranked them for overall performance at the end of the season.</p>
-        <p><span class="ref" aria-describedby="n2">2</span> INTA Fuerte Sequia and INTA Centro Sur come out on top. Each lands in the top three in about four of five resamples (81% and 77%). Neither clearly beats INTA Rojo, a variety released in five countries, because their 95% intervals cross zero. Only Tolupan Rojo falls clearly behind.</p>
-        <p><span class="ref" aria-describedby="n3">3</span> The differences are small (McFadden R² 0.01, p = 0.03). Recommend a group of leading varieties, not a single winner.</p>
+        <p><span class="ref">1</span> In the 2015 to 2016 trial run by CATIE in Nicaragua, 484 farmers each grew three of ten bean varieties and ranked them for overall performance at the end of the season.</p>
+        <p><span class="ref">2</span> INTA Fuerte Sequia and INTA Centro Sur come out on top. Each lands in the top three in about four of five resamples (81% and 77%). Neither clearly beats INTA Rojo, a variety released in five countries, because their 95% intervals cross zero. Only Tolupan Rojo falls clearly behind.</p>
+        <p><span class="ref">3</span> The differences are small (McFadden R² 0.01, p = 0.03). Recommend a group of leading varieties, not a single winner.</p>
         <figure class="chat-fig">
           <img src="examples/bean-nicaragua-preference.png" width="1267" height="782" alt="Dot plot of preference for ten bean varieties relative to INTA Rojo, with 95% intervals. INTA Fuerte Sequia and INTA Centro Sur lead, but their intervals overlap zero. Tolupan Rojo is the only variety clearly below. Test varieties in teal, INTA Rojo as reference in orange.">
           <figcaption>Drawn by the assistant from the trial data. Log-worth relative to INTA Rojo, with 95% intervals, n = 484 farmers.</figcaption>
         </figure>
-        <p><span class="ref" aria-describedby="n4">4</span> The small average gaps hide a climate effect. A 2019 PNAS study by van Etten and colleagues showed that bean rankings in Nicaraguan tricot trials shift above 18.7 °C maximum night temperature, where heat-tolerant varieties beat the local one.</p>
-        <p><span class="ref" aria-describedby="n5">5</span> Next step. Link each farm's night temperatures to its ranking, to see where each leading variety fits best.</p>
+        <p><span class="ref">4</span> The small average gaps hide a climate effect. A 2019 PNAS study by van Etten and colleagues showed that bean rankings in Nicaraguan tricot trials shift above 18.7 °C maximum night temperature, where heat-tolerant varieties beat the local one.</p>
+        <p><span class="ref">5</span> Next step. Link each farm's night temperatures to its ranking, to see where each leading variety fits best.</p>
       </article>
-
       <ol class="notes" aria-label="Where each part comes from">
-        <li id="n1"><span class="chip chip-data">Data</span> tricot-data v1.9.0, trial 7d6e9b2d479v. Farm list, variety names and release names come from the trial file. 484 of 704 farms gave an overall ranking.</li>
-        <li id="n2"><span class="chip chip-analysis">Analysis</span> The variety ranking use case of tricot-analysis-workflows, a Plackett-Luce model with 200 resamples. Run in Python with pyPlackettLuce 0.4.5.0 and pygosset 2.0.1.0 after the check against R passed.</li>
-        <li id="n3"><span class="chip chip-analysis">Analysis</span> The ranking decision record. When gaps are small, name a group of top varieties rather than a strict order.</li>
-        <li id="n4"><span class="chip chip-knowledge">Knowledge base</span> The card on van Etten et al. 2019, PNAS, doi 10.1073/pnas.1813720116, credited to the people behind it.</li>
-        <li id="n5"><span class="chip chip-data">Data</span> <span class="chip chip-analysis">Analysis</span> Night temperature for any farm from environment-data, analysed with the climate use case.</li>
+        <li><span class="tag">Data</span> tricot-data v1.9.0, trial 7d6e9b2d479v. Farm list, variety names and release names come from the trial file. 484 of 704 farms gave an overall ranking.</li>
+        <li><span class="tag">Analysis</span> The variety ranking use case of tricot-analysis-workflows, a Plackett-Luce model with 200 resamples. Run in Python with pyPlackettLuce 0.4.5.0 and pygosset 2.0.1.0 after the check against R passed.</li>
+        <li><span class="tag">Analysis</span> The ranking decision record. When gaps are small, name a group of top varieties rather than a strict order.</li>
+        <li><span class="tag tag-pink">Knowledge base</span> The card on van Etten et al. 2019, PNAS, doi 10.1073/pnas.1813720116, credited to the people behind it.</li>
+        <li><span class="tag">Data</span> <span class="tag">Analysis</span> Night temperature for any farm from environment-data, analysed with the climate use case.</li>
       </ol>
     </div>
-
     <details class="opened">
       <summary>Files the assistant opened</summary>
       <ul>
@@ -111,250 +188,161 @@
   </div>
 </section>
 
-<section id="compare" class="compare" aria-labelledby="compare-title">
-  <div class="section-head">
-    <h2 id="compare-title">The same assistant, without maniva</h2>
-    <p>Same question, same assistant, with and without the maniva link.</p>
-  </div>
-  <div class="compare-cols">
-    <article class="side side-without" aria-labelledby="side-without-title">
-      <h3 id="side-without-title">Without maniva</h3>
-      <p class="placeholder-tag">Placeholder</p>
-      <p>The recorded answer from the maniva benchmark goes here, word for word, once the benchmark runs.</p>
-    </article>
-    <article class="side side-with" aria-labelledby="side-with-title">
-      <h3 id="side-with-title">With maniva</h3>
-      <ul class="gains">
-        <li>Names the trial, the farmers and the varieties it rests on</li>
-        <li>Computes the ranking and says how sure it is</li>
-        <li>Brings in the published evidence, credited to its authors</li>
-        <li>Shows the code and the files it opened</li>
-        <li>Suggests the next analysis</li>
-      </ul>
-    </article>
-  </div>
-</section>
-
 <section id="ask" class="ask" aria-labelledby="ask-title">
-  <div class="section-head">
+  <div class="head-row">
     <h2 id="ask-title">Ask your own question</h2>
-    <p>Pick what you do, then open a question in your assistant with one click. Change the crop or the country to fit your work.</p>
+    <a class="more" href="use.html"><span aria-hidden="true">&rarr;</span> Read the full guide</a>
   </div>
-
-  <div class="roles">
-    <div class="role-tabs" role="tablist" aria-label="Who is asking">
-      <button type="button" role="tab" id="tab-breeder" aria-controls="panel-breeder" aria-selected="true">Breeder</button>
-      <button type="button" role="tab" id="tab-trial" aria-controls="panel-trial" aria-selected="false" tabindex="-1">Trial team</button>
-      <button type="button" role="tab" id="tab-student" aria-controls="panel-student" aria-selected="false" tabindex="-1">Student</button>
-      <button type="button" role="tab" id="tab-seed" aria-controls="panel-seed" aria-selected="false" tabindex="-1">Seed systems</button>
-      <button type="button" role="tab" id="tab-funder" aria-controls="panel-funder" aria-selected="false" tabindex="-1">Funder</button>
-    </div>
-
-    <div class="role-panel" role="tabpanel" id="panel-breeder" aria-labelledby="tab-breeder">
-      <ul class="asks">
-        <li><p>Which traits drive farmers' preference for cassava in Nigeria?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which traits drive farmers' preference for cassava in Nigeria?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which traits drive farmers' preference for cassava in Nigeria?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-        <li><p>How does temperature change the ranking of bean varieties?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How does temperature change the ranking of bean varieties?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How does temperature change the ranking of bean varieties?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-        <li><p>Is my candidate variety a breakthrough product for its market?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Is my candidate variety a breakthrough product for its market?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Is my candidate variety a breakthrough product for its market?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-      </ul>
-    </div>
-    <div class="role-panel" role="tabpanel" id="panel-trial" aria-labelledby="tab-trial" hidden>
-      <ul class="asks">
-        <li><p>How many farms does a tricot trial need?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many farms does a tricot trial need?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many farms does a tricot trial need?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-        <li><p>Which survey questions and traits should my sweetpotato trial use?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which survey questions and traits should my sweetpotato trial use?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which survey questions and traits should my sweetpotato trial use?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-        <li><p>How do I plan a training workshop on tricot trial design?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How do I plan a training workshop on tricot trial design?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How do I plan a training workshop on tricot trial design?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-      </ul>
-    </div>
-    <div class="role-panel" role="tabpanel" id="panel-student" aria-labelledby="tab-student" hidden>
-      <ul class="asks">
-        <li><p>Which trials and datasets exist for sorghum?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which trials and datasets exist for sorghum?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which trials and datasets exist for sorghum?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-        <li><p>How do I link farmer rankings with rainfall data?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How do I link farmer rankings with rainfall data?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How do I link farmer rankings with rainfall data?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-        <li><p>How should I set up a reproducible analysis project for my thesis?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How should I set up a reproducible analysis project for my thesis?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How should I set up a reproducible analysis project for my thesis?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-      </ul>
-    </div>
-    <div class="role-panel" role="tabpanel" id="panel-seed" aria-labelledby="tab-seed" hidden>
-      <ul class="asks">
-        <li><p>Do women and men prefer different bean varieties in these trials?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Do women and men prefer different bean varieties in these trials?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Do women and men prefer different bean varieties in these trials?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-        <li><p>Which sweetpotato varieties do farmers in Ghana prefer for market and for home?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which sweetpotato varieties do farmers in Ghana prefer for market and for home?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which sweetpotato varieties do farmers in Ghana prefer for market and for home?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-      </ul>
-    </div>
-    <div class="role-panel" role="tabpanel" id="panel-funder" aria-labelledby="tab-funder" hidden>
-      <ul class="asks">
-        <li><p>How many tricot trials exist, for which crops and countries?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-        <li><p>What does the published evidence say tricot has changed for farmers and breeding programmes?</p><span class="ask-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva What does the published evidence say tricot has changed for farmers and breeding programmes?" href="https://claude.ai/new">Claude</a><a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva What does the published evidence say tricot has changed for farmers and breeding programmes?" href="https://chatgpt.com/">ChatGPT</a></span></li>
-      </ul>
-    </div>
-  </div>
-  <p class="ask-tip">maniva is tested with Claude and ChatGPT. Gemini and Copilot give weaker answers for now. <a href="use.html">Read the full guide</a></p>
-</section>
-
-<section class="holdings" aria-label="What maniva holds">
-  <ul class="pillars">
-    <li>
-      <h2>Knowledge base</h2>
-      <ul>
-          <li><span translate="no" data-count="knowledge.summaries">72</span> <span>publication summaries</span></li>
-          <li><span translate="no" data-count="knowledge.topics">16</span> <span>topics</span></li>
-          <li><span translate="no" data-count="knowledge.crops">13</span> <span>crops</span></li>
-      </ul>
+  <p class="sub">Open a question in your assistant with one click. Change the crop or the country to fit your work. maniva is tested with Claude and ChatGPT. Gemini and Copilot give weaker answers for now.</p>
+  <ul class="cards">
+    <li class="card-dark">
+      <p class="card-type">Breeder</p>
+      <h3>Which traits drive farmers' preference for cassava in Nigeria?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which traits drive farmers&#x27; preference for cassava in Nigeria?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which traits drive farmers&#x27; preference for cassava in Nigeria?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
     <li>
-      <h2>Protocols</h2>
-      <ul>
-          <li><span translate="no" data-count="protocols.variety_testing">13</span> <span>variety testing protocols</span></li>
-          <li><span translate="no" data-count="protocols.seed_systems">4</span> <span>seed system protocols</span></li>
-          <li><span translate="no" data-count="protocols.breeding">1</span> <span>breeding protocol</span></li>
-          <li><span translate="no" data-count="protocols.base">1</span> <span>base protocol</span></li>
-          <li><span>Available in</span> <span translate="no" data-count="protocols.languages">5</span> <span>languages</span></li>
-      </ul>
+      <p class="card-type">Breeder</p>
+      <h3>How does temperature change the ranking of bean varieties?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How does temperature change the ranking of bean varieties?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How does temperature change the ranking of bean varieties?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
     <li>
-      <h2>Data</h2>
-      <ul>
-          <li><span translate="no" data-count="data.trials">511</span> <span>field trials</span></li>
-          <li><span translate="no" data-count="data.crops">41</span> <span>crops</span></li>
-          <li><span translate="no" data-count="data.countries">20</span> <span>countries</span></li>
-          <li><span>On-farm trials since</span> <span translate="no" data-count="data.since">2011</span></li>
-          <li>Rainfall, temperature, elevation and soil for any site</li>
-      </ul>
+      <p class="card-type">Seed systems</p>
+      <h3>Do women and men prefer different bean varieties in these trials?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Do women and men prefer different bean varieties in these trials?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Do women and men prefer different bean varieties in these trials?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
     <li>
-      <h2>Analysis</h2>
-      <ul>
-          <li><span translate="no" data-count="analysis.use_cases">13</span> <span>question-based use cases</span></li>
-          <li><span translate="no" data-count="analysis.decision_records">11</span> <span>method decision records</span></li>
-          <li><span translate="no" data-count="analysis.r_packages">4</span> <span>R packages</span></li>
-          <li><span translate="no" data-count="analysis.python_ports">3</span> <span>Python ports</span></li>
-          <li><span translate="no" data-count="analysis.reporting_standards">1</span> <span>reporting standard</span></li>
-          <li><span translate="no" data-count="analysis.templates">1</span> <span>project template</span></li>
-      </ul>
+      <p class="card-type">Funder</p>
+      <h3>How many tricot trials exist, for which crops and countries?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
+    </li>
+    <li>
+      <p class="card-type">Trial team</p>
+      <h3>How many farms does a tricot trial need?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many farms does a tricot trial need?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many farms does a tricot trial need?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
+    </li>
+    <li>
+      <p class="card-type">Trial team</p>
+      <h3>Which survey questions and traits should my sweetpotato trial use?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which survey questions and traits should my sweetpotato trial use?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which survey questions and traits should my sweetpotato trial use?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
+    </li>
+    <li>
+      <p class="card-type">Student</p>
+      <h3>How do I link farmer rankings with rainfall data?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How do I link farmer rankings with rainfall data?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How do I link farmer rankings with rainfall data?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
+    </li>
+    <li>
+      <p class="card-type">Breeder</p>
+      <h3>Is my candidate variety a breakthrough product for its market?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Is my candidate variety a breakthrough product for its market?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Is my candidate variety a breakthrough product for its market?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
   </ul>
 </section>
 
 <section id="layers" class="layers" aria-labelledby="layers-title">
-  <div class="section-head">
-    <h2 id="layers-title">Four layers, one entry point</h2>
-    <p>Each layer lives in its own repository, with its own version, licence and DOI. maniva sends each question to the layers that answer it.</p>
-  </div>
+  <h2 id="layers-title">Data sources</h2>
+  <p class="sub">Four layers, one entry point. Every layer can also be used on its own.</p>
 
-  <div class="layer-wrap">
-    <ol class="layer-list">
-      <li class="layer" data-layer="knowledge">
-        <div class="layer-name">
-          <h3>Knowledge base</h3>
-          <p class="layer-q">What does the published evidence say?</p>
-        </div>
-        <p class="layer-body">Verified cards on the open-access tricot literature. Findings carry their primary citation and the people behind them.</p>
-        <ul class="repos">
-          <li><a href="https://github.com/AgrDataSci/tricot-knowledge-base">tricot-knowledge-base</a></li>
-        </ul>
-        <p class="status">Active, assistant guide ready</p>
-      </li>
-      <li class="layer" data-layer="protocols">
-        <div class="layer-name">
-          <h3>Protocols</h3>
-          <p class="layer-q">How do I run a trial?</p>
-        </div>
-        <p class="layer-body">Standard operating procedures, surveys and trait metadata in five languages, with traits mapped to the Crop Ontology.</p>
-        <ul class="repos">
-          <li><a href="https://github.com/AgrDataSci/tricot-protocols">tricot-protocols</a></li>
-          <li><a href="https://github.com/AgrDataSci/tricot-workshop">tricot-workshop</a></li>
-        </ul>
-        <p class="status">Available, assistant guide planned</p>
-      </li>
-      <li class="layer" data-layer="data">
-        <div class="layer-name">
-          <h3>Data</h3>
-          <p class="layer-q">What did the trials find?</p>
-        </div>
-        <p class="layer-body">Harmonized trial data in JSON, one file per trial, archived on Zenodo under CC0, plus daily weather, elevation and soil for any site.</p>
-        <ul class="repos">
-          <li><a href="https://github.com/AgrDataSci/tricot-data">tricot-data</a></li>
-          <li><a href="https://github.com/AgrDataSci/environment-data">environment-data</a></li>
-        </ul>
-        <p class="status">Available, assistant guide planned</p>
-      </li>
-      <li class="layer" data-layer="analysis">
-        <div class="layer-name">
-          <h3>Analysis</h3>
-          <p class="layer-q">How do we reason with the data?</p>
-        </div>
-        <p class="layer-body">Curated use cases with decision records on methods and their limits, the R packages they run on and their Python ports, a template for reproducible, FAIR projects, and a standard for technical and annual reports.</p>
-        <ul class="repos">
-          <li><a href="https://github.com/AgrDataSci/tricot-analysis-workflows">tricot-analysis-workflows</a></li>
-          <li><a href="https://github.com/AgrDataSci/gosset">gosset</a></li>
-          <li><a href="https://github.com/AgrDataSci/ClimMobTools">ClimMobTools</a></li>
-          <li><a href="https://github.com/AgrDataSci/climatrends">climatrends</a></li>
-          <li><a href="https://github.com/AgrDataSci/chirps">chirps</a></li>
-          <li><a href="https://github.com/AgrDataSci/pyPlackettLuce">pyPlackettLuce</a></li>
-          <li><a href="https://github.com/AgrDataSci/pygosset">pygosset</a></li>
-          <li><a href="https://github.com/AgrDataSci/pyclimatrends">pyclimatrends</a></li>
-          <li><a href="https://github.com/AgrDataSci/pyClimMobTools">pyClimMobTools</a></li>
-          <li><a href="https://github.com/AgrDataSci/ClimMob-analysis">ClimMob-analysis</a></li>
-          <li><a href="https://github.com/AgrDataSci/template-repo-data-analysis">template-repo-data-analysis</a></li>
-          <li><a href="https://github.com/AgrDataSci/maniva-reports">maniva-reports</a></li>
-        </ul>
-        <p class="status">Active, assistant guide ready, packages on CRAN</p>
-      </li>
-    </ol>
-  </div>
-  <p class="links-note">The layers connect through shared identifiers. A paper card names the dataset its findings rest on, a dataset names the protocol that produced it, and protocols and data share trait definitions from the Crop Ontology.</p>
+  <article class="area">
+    <div class="area-text">
+      <h3>Knowledge base</h3>
+      <p class="area-q">What does the published evidence say?</p>
+      <p>Verified cards on the open-access tricot literature. Findings carry their primary citation and the people behind them.</p>
+      <p class="area-meta"><span translate="no" data-count="knowledge.summaries">72</span> publication summaries, <span translate="no" data-count="knowledge.topics">16</span> topics, <span translate="no" data-count="knowledge.crops">13</span> crops. Active, assistant guide ready.</p>
+      <ul class="tags"><li><a href="https://github.com/AgrDataSci/tricot-knowledge-base">tricot-knowledge-base</a></li></ul>
+    </div>
+    <div class="area-tile tile-pink" aria-hidden="true"><span>What we know</span></div>
+  </article>
+
+  <article class="area flip">
+    <div class="area-text">
+      <h3>Protocols</h3>
+      <p class="area-q">How do I run a trial?</p>
+      <p>Standard operating procedures, surveys and trait metadata in five languages, with traits mapped to the Crop Ontology.</p>
+      <p class="area-meta"><span translate="no" data-count="protocols.variety_testing">13</span> variety testing, <span translate="no" data-count="protocols.seed_systems">4</span> seed system, <span translate="no" data-count="protocols.breeding">1</span> breeding and <span translate="no" data-count="protocols.base">1</span> base protocol. Available, assistant guide planned.</p>
+      <ul class="tags"><li><a href="https://github.com/AgrDataSci/tricot-protocols">tricot-protocols</a></li><li><a href="https://github.com/AgrDataSci/tricot-workshop">tricot-workshop</a></li></ul>
+    </div>
+    <div class="area-tile tile-mint" aria-hidden="true"><span>How we do it</span></div>
+  </article>
+
+  <article class="area">
+    <div class="area-text">
+      <h3>Data</h3>
+      <p class="area-q">What did the trials find?</p>
+      <p>Harmonized trial data, one file per trial, archived on Zenodo under CC0, plus daily weather, elevation and soil for any site.</p>
+      <p class="area-meta"><span translate="no" data-count="data.trials">511</span> field trials, <span translate="no" data-count="data.crops">41</span> crops, <span translate="no" data-count="data.countries">20</span> countries. Available, assistant guide planned.</p>
+      <ul class="tags"><li><a href="https://github.com/AgrDataSci/tricot-data">tricot-data</a></li><li><a href="https://github.com/AgrDataSci/environment-data">environment-data</a></li></ul>
+    </div>
+    <div class="area-tile tile-pink" aria-hidden="true"><span>What we found</span></div>
+  </article>
+
+  <article class="area flip">
+    <div class="area-text">
+      <h3>Analysis</h3>
+      <p class="area-q">How do we reason with the data?</p>
+      <p>Curated use cases with decision records on methods and their limits, the R packages they run on and their Python ports, a template for reproducible, FAIR projects, and a standard for technical and annual reports.</p>
+      <p class="area-meta"><span translate="no" data-count="analysis.use_cases">13</span> use cases, <span translate="no" data-count="analysis.decision_records">11</span> decision records, <span translate="no" data-count="analysis.r_packages">4</span> R packages, <span translate="no" data-count="analysis.python_ports">3</span> Python ports. Active, packages on CRAN.</p>
+      <ul class="tags">
+        <li><a href="https://github.com/AgrDataSci/tricot-analysis-workflows">tricot-analysis-workflows</a></li>
+        <li><a href="https://github.com/AgrDataSci/gosset">gosset</a></li>
+        <li><a href="https://github.com/AgrDataSci/ClimMobTools">ClimMobTools</a></li>
+        <li><a href="https://github.com/AgrDataSci/climatrends">climatrends</a></li>
+        <li><a href="https://github.com/AgrDataSci/chirps">chirps</a></li>
+        <li><a href="https://github.com/AgrDataSci/pyPlackettLuce">pyPlackettLuce</a></li>
+        <li><a href="https://github.com/AgrDataSci/pygosset">pygosset</a></li>
+        <li><a href="https://github.com/AgrDataSci/pyclimatrends">pyclimatrends</a></li>
+        <li><a href="https://github.com/AgrDataSci/pyClimMobTools">pyClimMobTools</a></li>
+        <li><a href="https://github.com/AgrDataSci/ClimMob-analysis">ClimMob-analysis</a></li>
+        <li><a href="https://github.com/AgrDataSci/template-repo-data-analysis">template-repo-data-analysis</a></li>
+        <li><a href="https://github.com/AgrDataSci/maniva-reports">maniva-reports</a></li>
+      </ul>
+    </div>
+    <div class="area-tile tile-mint" aria-hidden="true"><span>How we reason with it</span></div>
+  </article>
 </section>
 
 <section class="principles" aria-labelledby="principles-title">
   <h2 id="principles-title">How we keep it trustworthy</h2>
-  <ul>
-    <li><b>One repository per layer.</b> Each stays the single source of truth and keeps its own citation and DOI.</li>
-    <li><b>Verified content.</b> Numbers are checked against their sources and carry their primary citation. Uncertainty is stated, not smoothed over.</li>
-    <li><b>History is never rewritten.</b> Corrections are new commits, logged in the <a href="https://github.com/AgrDataSci/maniva/blob/main/CHANGELOG.md">changelog</a> and checkable against an independent archive. See the <a href="https://github.com/AgrDataSci/maniva/blob/main/PROVENANCE.md">provenance policy</a>.</li>
-    <li><b>Open by default.</b> Data under CC0 1.0, software under MIT, documentation, protocols and methods under CC BY 4.0.</li>
+  <ul class="cols4">
+    <li><h3>One repository per layer</h3><p>Each stays the single source of truth and keeps its own citation and DOI.</p></li>
+    <li><h3>Verified content</h3><p>Numbers are checked against their sources and carry their primary citation. Uncertainty is stated, not smoothed over.</p></li>
+    <li><h3>History is never rewritten</h3><p>Corrections are new commits, logged in the <a href="https://github.com/AgrDataSci/maniva/blob/main/CHANGELOG.md">changelog</a> and checkable against an independent archive. See the <a href="https://github.com/AgrDataSci/maniva/blob/main/PROVENANCE.md">provenance policy</a>.</p></li>
+    <li><h3>Open by default</h3><p>Data under CC0 1.0, software under MIT, documentation, protocols and methods under CC BY 4.0.</p></li>
   </ul>
 </section>
 
 <section id="work" class="work" aria-labelledby="work-title">
-  <div class="section-head">
-    <h2 id="work-title">Collaborate</h2>
-    <p>maniva grows through the people who use it. Each layer is a paper, and partners who shape a layer join it as co-authors.</p>
+  <div class="work-card">
+    <div class="work-text">
+      <h2 id="work-title">Work with us</h2>
+      <p>maniva grows through the people who use it. Each layer is a paper, and partners who shape a layer join it as co-authors.</p>
+      <ul class="offers">
+        <li><h3>Try maniva</h3><p>Ask real questions from your work and tell us where it helps and where it fails. You choose to stay anonymous, be acknowledged or join the project.</p><a class="btn-dark" href="use.html">Start testing <span aria-hidden="true">&rarr;</span></a></li>
+        <li><h3>Contribute data</h3><p>Run tricot trials? Your data plug into the commons for analysis, advancement decisions and planning new trials, and you join the data paper as a co-author.</p><a class="btn-dark" href="https://forms.gle/2cK7tTxPFCQmq4AQ7">Propose your data <span aria-hidden="true">&rarr;</span></a></li>
+        <li><h3>Partner or fund</h3><p>Add a new domain, such as climate, household or agronomy data, or support the work in breeding programmes and national research systems.</p><a class="btn-dark" href="#team">Talk to the team <span aria-hidden="true">&rarr;</span></a></li>
+      </ul>
+    </div>
+    <div class="work-tile tile-mint" aria-hidden="true"></div>
   </div>
-  <ul class="offers">
-    <li>
-      <h3>Try maniva</h3>
-      <p>Ask maniva real questions from your work and tell us where it helps and where it fails. The guide takes you from the first question to sending feedback, and you choose to stay anonymous, be acknowledged or join the project.</p>
-      <a class="btn-link" href="use.html">Start testing</a>
-    </li>
-    <li>
-      <h3>Contribute data</h3>
-      <p>Run tricot trials? Your data plug into the commons for analysis, advancement decisions and planning new trials, and you join the data paper as a co-author.</p>
-      <a class="btn-link" href="https://forms.gle/2cK7tTxPFCQmq4AQ7">Propose your data</a>
-    </li>
-    <li>
-      <h3>Partner or fund</h3>
-      <p>Add a new domain, such as climate, household or agronomy data, or support the work in breeding programmes and national research systems.</p>
-      <a class="btn-link" href="#team">Talk to the team</a>
-    </li>
-  </ul>
 </section>
 
 <section id="team" class="team" aria-labelledby="team-title">
-  <div class="section-head">
-    <h2 id="team-title">Talk to the team</h2>
-    <p>Write to any of us about data, partnerships or funding. All three of us are at the Alliance of Bioversity International and CIAT.</p>
-  </div>
+  <h2 id="team-title">Talk to the team</h2>
+  <p class="sub">Write to any of us about data, partnerships or funding. All three of us are at the Alliance of Bioversity International and CIAT.</p>
   <ul class="people">
     <li>
       <h3>Kauê de Sousa</h3>
       <p>Scientist. Leads maniva. Brings farmer and market perspectives into agricultural research through tricot, open data and open-source software.</p>
-      <p class="reach"><a class="btn-link" href="mailto:k.desousa@cgiar.org">k.desousa@cgiar.org</a> <a href="https://orcid.org/0000-0002-7571-7845">ORCID</a></p>
+      <p class="reach"><a href="mailto:k.desousa@cgiar.org">k.desousa@cgiar.org</a> <a href="https://orcid.org/0000-0002-7571-7845">ORCID</a></p>
     </li>
     <li>
       <h3>Marie-Angélique Laporte</h3>
       <p>Data Management and Open Science Lead. Standards, ontologies, governance and provenance, following FAIR principles and BrAPI.</p>
-      <p class="reach"><a class="btn-link" href="mailto:m.a.laporte@cgiar.org">m.a.laporte@cgiar.org</a> <a href="https://orcid.org/0000-0002-8461-9745">ORCID</a></p>
+      <p class="reach"><a href="mailto:m.a.laporte@cgiar.org">m.a.laporte@cgiar.org</a> <a href="https://orcid.org/0000-0002-8461-9745">ORCID</a></p>
     </li>
     <li>
       <h3>Jacob van Etten</h3>
       <p>Director, Digital Inclusion. Originator of tricot. Cognitive and social aspects of citizen science, and interdisciplinarity between social and agricultural science.</p>
-      <p class="reach"><a class="btn-link" href="mailto:j.vanetten@cgiar.org">j.vanetten@cgiar.org</a> <a href="https://orcid.org/0000-0001-7554-2558">ORCID</a></p>
+      <p class="reach"><a href="mailto:j.vanetten@cgiar.org">j.vanetten@cgiar.org</a> <a href="https://orcid.org/0000-0001-7554-2558">ORCID</a></p>
     </li>
   </ul>
 </section>
@@ -375,7 +363,7 @@
 
 <section id="cite" class="cite" aria-labelledby="cite-title">
   <h2 id="cite-title">Cite maniva</h2>
-  <p>When you use a specific layer, cite that repository too, and cite the original papers for any finding.</p>
+  <p class="sub">When you use a specific layer, cite that repository too, and cite the original papers for any finding.</p>
   <div class="cite-box">
     <p id="citation" translate="no">de Sousa K, Laporte MA, Youngberg B, Cremaschi A, Chase R, Rouard M, Guignon V, van Etten J (2026). maniva. An open commons for agricultural research. Version <span data-version>1.0.0</span>. https://doi.org/10.5281/zenodo.24011051</p>
     <button type="button" class="btn btn-quiet" data-copy="#citation">Copy citation</button>
@@ -386,21 +374,51 @@
 
 </main>
 
-<footer class="foot">
-  <img class="foot-mark foot-mark-light" src="logo/maniva-mark.svg" alt="" width="44" height="44">
-  <img class="foot-mark foot-mark-dark" src="logo/maniva-mark-reversed.svg" alt="" width="44" height="44">
-  <div>
+<div class="partners-strip">
+  <div class="partners-in">
     <p>maniva is developed by the Alliance of Bioversity International and CIAT with support from the CGIAR Digital Transformation Accelerator and the 1000FARMS team.</p>
-    <p>Content on this site is released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with rights held by the International Plant Genetic Resources Institute (Bioversity International).</p>
     <div class="partners" role="group" aria-label="Partners">
       <img src="partners/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" class="logo-wide" width="401" height="139">
       <img src="partners/cgiar-digital-transformation.png" alt="CGIAR Digital Transformation" class="logo-dt" width="1117" height="240">
       <img src="partners/1000farms.png" alt="1000FARMS" class="logo-tall" width="174" height="240">
     </div>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-cols">
+      <div>
+        <img class="foot-logo" src="logo/maniva-logo-horizontal-reversed.svg" alt="maniva" width="170" height="48">
+        <p>An open commons for agricultural research.</p>
+      </div>
+      <div>
+        <p class="foot-h">Quicklinks</p>
+        <ul>
+          <li><a href="use.html">How to use</a></li>
+          <li><a href="#layers">Data sources</a></li>
+          <li><a href="#team">Contact</a></li>
+          <li><a href="https://github.com/AgrDataSci/maniva">GitHub</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Trust</p>
+        <ul>
+          <li><a href="https://github.com/AgrDataSci/maniva/blob/main/CHANGELOG.md">Changelog</a></li>
+          <li><a href="https://github.com/AgrDataSci/maniva/blob/main/PROVENANCE.md">Provenance policy</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.24011051">Zenodo archive</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Feedback</p>
+        <a class="btn-light" href="https://forms.gle/iJqjqCWhWVify6mH6">Give feedback <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+    <p class="foot-legal">Content on this site is released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with rights held by the International Plant Genetic Resources Institute (Bioversity International).</p>
     <p class="version"><span>Version</span> <span data-version>1.0.0</span><span data-commit></span></p>
   </div>
 </footer>
 
-<script src="main.js?v=11" defer></script>
+<script src="main.js?v=12" defer></script>
 </body>
 </html>

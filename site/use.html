@@ -17,8 +17,8 @@
 <link rel="icon" type="image/svg+xml" href="logo/maniva-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=19">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Noto+Serif:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=21">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -26,8 +26,7 @@
 
 <header class="top">
   <a class="wordmark" href="./" aria-label="maniva home">
-    <img class="wordmark-light" src="logo/maniva-logo-horizontal.svg" alt="maniva" width="150" height="42">
-    <img class="wordmark-dark" src="logo/maniva-logo-horizontal-reversed.svg" alt="" width="150" height="42">
+    <img src="logo/maniva-logo-horizontal.svg" alt="maniva" width="160" height="45">
   </a>
   <nav aria-label="Main">
     <a href="use.html" aria-current="page">How to use</a>
@@ -161,21 +160,51 @@ Report only what happened in this conversation. Show me the report so I can chec
 
 </main>
 
-<footer class="foot">
-  <img class="foot-mark foot-mark-light" src="logo/maniva-mark.svg" alt="" width="44" height="44">
-  <img class="foot-mark foot-mark-dark" src="logo/maniva-mark-reversed.svg" alt="" width="44" height="44">
-  <div>
+<div class="partners-strip">
+  <div class="partners-in">
     <p>maniva is developed by the Alliance of Bioversity International and CIAT with support from the CGIAR Digital Transformation Accelerator and the 1000FARMS team.</p>
-    <p>Content on this site is released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with rights held by the International Plant Genetic Resources Institute (Bioversity International).</p>
     <div class="partners" role="group" aria-label="Partners">
       <img src="partners/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" class="logo-wide" width="401" height="139">
       <img src="partners/cgiar-digital-transformation.png" alt="CGIAR Digital Transformation" class="logo-dt" width="1117" height="240">
       <img src="partners/1000farms.png" alt="1000FARMS" class="logo-tall" width="174" height="240">
     </div>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-cols">
+      <div>
+        <img class="foot-logo" src="logo/maniva-logo-horizontal-reversed.svg" alt="maniva" width="170" height="48">
+        <p>An open commons for agricultural research.</p>
+      </div>
+      <div>
+        <p class="foot-h">Quicklinks</p>
+        <ul>
+          <li><a href="use.html">How to use</a></li>
+          <li><a href="./#layers">Data sources</a></li>
+          <li><a href="./#team">Contact</a></li>
+          <li><a href="https://github.com/AgrDataSci/maniva">GitHub</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Trust</p>
+        <ul>
+          <li><a href="https://github.com/AgrDataSci/maniva/blob/main/CHANGELOG.md">Changelog</a></li>
+          <li><a href="https://github.com/AgrDataSci/maniva/blob/main/PROVENANCE.md">Provenance policy</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.24011051">Zenodo archive</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Feedback</p>
+        <a class="btn-light" href="https://forms.gle/iJqjqCWhWVify6mH6">Give feedback <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+    <p class="foot-legal">Content on this site is released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with rights held by the International Plant Genetic Resources Institute (Bioversity International).</p>
     <p class="version"><span>Version</span> <span data-version>1.0.0</span><span data-commit></span></p>
   </div>
 </footer>
 
-<script src="main.js?v=10" defer></script>
+<script src="main.js?v=12" defer></script>
 </body>
 </html>
