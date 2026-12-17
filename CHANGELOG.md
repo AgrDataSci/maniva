@@ -6,6 +6,10 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ## Unreleased
 
+### Added
+
+- socioeconomic-data joins the data layer. It redistributes published household surveys, starting with RHoMIS (53,144 farm households in 33 countries, CC0 1.0), as small tables with agent skills that describe who farms around trial sites or any other points. `SKILL.md`, `AGENTS.md`, `llms.txt`, the README table and diagram, `CITATION.cff` and `.zenodo.json` now route household and socioeconomic questions to it, with the rule that credit and license stay with the people who produced the data (17 Dec 2026).
+
 ### Changed
 
 - "Contribute data" invites any data, from field trials, agronomy studies or household surveys, not only tricot trials (17 Dec 2026).
