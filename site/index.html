@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>maniva. An open commons for agricultural research</title>
-<meta name="description" content="maniva is an open, AI-ready knowledge infrastructure for agricultural research. It combines open, FAIR research assets with reusable AI skills, so AI assistants can find, interpret and analyse scientific knowledge in a transparent, traceable and reproducible way.">
+<meta name="description" content="Open agricultural research is hard to find and link. maniva connects papers, protocols, data and code, so your AI assistant answers from the sources.">
 <meta property="og:title" content="maniva">
 <meta property="og:description" content="An open commons for agricultural research.">
 <meta property="og:image" content="https://maniva.cgiar.org/share-card.png">
@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Noto+Serif:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=23">
+<link rel="stylesheet" href="styles.css?v=24">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -51,8 +51,9 @@
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-in">
     <div class="hero-panel">
-      <h1 id="hero-title">An open commons for agricultural research</h1>
-      <p class="hero-def">maniva gives your AI assistant the evidence, protocols, trial data and analysis code behind agricultural research, so its answers are transparent, traceable and reproducible.</p>
+      <p class="kicker">An open commons for agricultural research</p>
+      <h1 id="hero-title">The evidence is open. Finding it is the hard part.</h1>
+      <p class="hero-def">You have a decision to make. Which varieties to scale. Which lines to advance. How to plan a trial. Paste one maniva link into your AI assistant and ask your question. The answer comes from the trial data, and every statement shows its source.</p>
       <div class="ask-buttons">
         <a class="btn-mint" data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which new groundnut varieties should we scale in Tanzania, and in which zones?" href="https://claude.ai/new">Ask in Claude <span aria-hidden="true">&rarr;</span></a>
         <a class="btn-mint" data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which new groundnut varieties should we scale in Tanzania, and in which zones?" href="https://chatgpt.com/">Ask in ChatGPT <span aria-hidden="true">&rarr;</span></a>
@@ -73,10 +74,10 @@
 
 <nav class="subnav" aria-label="On this page">
   <div class="subnav-in">
-    <a href="#overview">Overview</a>
+    <a href="#problem">The problem</a>
     <a href="#how">How it works</a>
     <a href="#answer">Example</a>
-    <a href="#ask">Ask a question</a>
+    <a href="#ask">Who is it for</a>
     <a href="#layers">Data sources</a>
     <a href="#work">Work with us</a>
     <a href="#team">Team</a>
@@ -85,10 +86,24 @@
   <span class="subnav-progress" aria-hidden="true"></span>
 </nav>
 
+<section id="problem" class="problem" aria-labelledby="problem-title">
+  <h2 id="problem-title">The problem</h2>
+  <p class="lead">The trial data, the methods and the papers are all published. But they sit in different places, and nothing links them.</p>
+  <ul class="cols3">
+    <li><h3>The pieces sit apart</h3><p>Papers, protocols, data and code are in different places. Nothing links them, so you have to put them together yourself.</p></li>
+    <li><h3>You need someone who knows</h3><p>Few people know how the pieces fit. You ask a colleague who knows, wait for their time, and spend a lot of your own puzzling.</p></li>
+    <li><h3>AI assistants guess</h3><p>Without the sources, an assistant answers from memory, with no source and an incomplete knowledge of the context. It may invent a number.</p></li>
+  </ul>
+</section>
+
 <section id="overview" class="overview" aria-labelledby="overview-title">
-  <h2 id="overview-title">Overview</h2>
-  <p class="lead">maniva is an open, AI-ready knowledge infrastructure for agricultural research. It combines open and FAIR research assets with reusable AI skills, so AI assistants can access, interpret and analyse scientific knowledge in a transparent, traceable and reproducible way.</p>
-  <p class="indent">Methods used to be hard to assess, data came without metadata or context, and nobody linked trial results with climate data and the published evidence. maniva puts all of it in one place. You use it through the AI assistant you already have, with one link.</p>
+  <h2 id="overview-title">What maniva changes</h2>
+  <ul class="cols4">
+    <li><h3>One link</h3><p>It shows your assistant where everything is and how it connects.</p></li>
+    <li><h3>A source for every statement</h3><p>A paper, a protocol or a dataset, with a link you can open.</p></li>
+    <li><h3>Numbers from the data</h3><p>The assistant runs the analysis and shows its code. If maniva has no answer, it says so.</p></li>
+    <li><h3>On-farm testing is the first use case</h3><p>maniva starts with tricot, where each farmer tests three options and ranks them, with weather and soil data for every site. It does not stop there. Agronomy data from CAROB and socio-economic data from RHOMIS come next.</p></li>
+  </ul>
 
   <h3 class="stats-title">What is inside</h3>
   <ul class="stats">
@@ -102,6 +117,7 @@
 
 <section id="how" class="how" aria-labelledby="how-title">
   <h2 id="how-title">How it works</h2>
+  <p class="lead">maniva is an open, AI-ready knowledge infrastructure for agricultural research. It combines open and FAIR research assets with reusable AI skills, so AI assistants can access, interpret and analyse scientific knowledge in a transparent, traceable and reproducible way.</p>
   <p class="sub">One link connects your assistant to the knowledge base. Its four layers each live in their own repository, with their own version, licence and DOI.</p>
 
   <div class="diagram" role="img" aria-label="Your AI assistant reads the maniva link. maniva is the knowledge base, and its main skill routes each question to four layers: evidence, protocols, data and analysis. Data covers on-farm testing and environmental data, with breeding, agronomy and socio-economic data under development. Shared keys on what, where and when connect the layers. Analysis delivers use cases, packages, a project template and reports.">
@@ -128,7 +144,7 @@
           <li class="on">On-farm testing (tricot)</li>
           <li class="on">Environmental (CHIRPS, CHIRTS, soil)</li>
           <li>Breeding</li>
-          <li>Agronomy</li>
+          <li>Agronomy (CAROB)</li>
           <li>Socio-economic (RHOMIS)</li>
         </ul>
       </li>
@@ -191,50 +207,46 @@
 
 <section id="ask" class="ask" aria-labelledby="ask-title">
   <div class="head-row">
-    <h2 id="ask-title">Ask your own question</h2>
+    <h2 id="ask-title">Who is it for</h2>
     <a class="more" href="use.html"><span aria-hidden="true">&rarr;</span> Read the full guide</a>
   </div>
   <p class="sub">Open a question in your assistant with one click. Change the crop or the country to fit your work. maniva is tested with Claude and ChatGPT. Gemini and Copilot give weaker answers for now.</p>
-  <ul class="cards">
+  <ul class="cards cards-3">
     <li class="card-dark">
+      <p class="card-type">Project lead</p>
+      <p class="card-need">Writing a scaling project. Needs to say which varieties, where and why.</p>
+      <h3>Which new groundnut varieties should we scale in Tanzania, and in which zones?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which new groundnut varieties should we scale in Tanzania, and in which zones?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which new groundnut varieties should we scale in Tanzania, and in which zones?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
+    </li>
+    <li>
       <p class="card-type">Breeder</p>
+      <p class="card-need">Choosing which lines to advance. Has station yields. Needs to know what farmers prefer.</p>
       <h3>Which traits drive farmers' preference for cassava in Nigeria?</h3>
       <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which traits drive farmers&#x27; preference for cassava in Nigeria?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which traits drive farmers&#x27; preference for cassava in Nigeria?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
     <li>
-      <p class="card-type">Breeder</p>
-      <h3>Which cowpea variety grows better in the dry conditions of Kano?</h3>
-      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which cowpea variety grows better in the dry conditions of Kano?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which cowpea variety grows better in the dry conditions of Kano?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
-    </li>
-    <li>
-      <p class="card-type">Seed systems</p>
+      <p class="card-type">Gender specialist</p>
+      <p class="card-need">Checking who a variety serves. Needs to know if women and men choose differently.</p>
       <h3>Do women and men prefer different bean varieties in these trials?</h3>
       <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Do women and men prefer different bean varieties in these trials?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Do women and men prefer different bean varieties in these trials?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
     <li>
-      <p class="card-type">Funder</p>
-      <h3>How many tricot trials exist, for which crops and countries?</h3>
-      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
-    </li>
-    <li>
-      <p class="card-type">Trial team</p>
+      <p class="card-type">Trial coordinator</p>
+      <p class="card-need">Planning a first tricot trial. Needs the steps and the survey questions.</p>
       <h3>How many farms does a tricot trial need?</h3>
       <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many farms does a tricot trial need?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many farms does a tricot trial need?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
     <li>
-      <p class="card-type">Trial team</p>
-      <h3>Which survey questions and traits should my sweetpotato trial use?</h3>
-      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Which survey questions and traits should my sweetpotato trial use?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Which survey questions and traits should my sweetpotato trial use?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
+      <p class="card-type">Funder</p>
+      <p class="card-need">Reviewing a proposal. Needs to know what has already been tested.</p>
+      <h3>How many tricot trials exist, for which crops and countries?</h3>
+      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How many tricot trials exist, for which crops and countries?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
     <li>
       <p class="card-type">Student</p>
+      <p class="card-need">Studying climate and farmer preference. Needs to link rankings with rainfall.</p>
       <h3>How do I link farmer rankings with rainfall data?</h3>
       <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva How do I link farmer rankings with rainfall data?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva How do I link farmer rankings with rainfall data?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
-    </li>
-    <li>
-      <p class="card-type">Breeder</p>
-      <h3>Is my candidate variety a breakthrough product for its market?</h3>
-      <p class="card-links"><a data-ask="claude" data-prompt="https://github.com/AgrDataSci/maniva Is my candidate variety a breakthrough product for its market?" href="https://claude.ai/new">Claude <span aria-hidden="true">&nearr;</span></a> <a data-ask="chatgpt" data-prompt="https://github.com/AgrDataSci/maniva Is my candidate variety a breakthrough product for its market?" href="https://chatgpt.com/">ChatGPT <span aria-hidden="true">&nearr;</span></a></p>
     </li>
   </ul>
 </section>
