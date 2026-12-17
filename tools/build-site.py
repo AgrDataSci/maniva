@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / "site"
-BASE_URL = "https://agrdatasci.github.io/maniva/"
+BASE_URL = "https://maniva.cgiar.org/"
 LANGS = [("en", "English", "EN", "en_US")]  # extended from site/i18n/*.json
 ASSET_PREFIXES = ("logo/", "partners/", "styles.css", "main.js", "share-card.png", "version.json")
 # English words that stay the same in every language and need no translation

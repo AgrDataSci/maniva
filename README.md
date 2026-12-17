@@ -12,7 +12,7 @@
 
 *An open commons for agricultural research*
 
-Visit the website at [agrdatasci.github.io/maniva](https://agrdatasci.github.io/maniva/).
+Visit the website at [maniva.cgiar.org](https://maniva.cgiar.org/).
 
 > Kauê de Sousa, Marie-Angélique Laporte, Brayden Youngberg, Almendra Cremaschi, Rachel Chase, Mathieu Rouard, Valentin Guignon, Jacob van Etten
 

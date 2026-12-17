@@ -1,7 +1,16 @@
 # Builds the maniva website in English, Spanish, French and Portuguese from site/
 # (translations in site/i18n) and the logo files in docs/logo,
-# and publishes it to GitHub Pages at https://agrdatasci.github.io/maniva/.
+# and publishes it to GitHub Pages at https://maniva.cgiar.org/.
 # Pages must be set to "GitHub Actions" in Settings > Pages (one time).
+#
+# Custom domain (one time). The domain is set in Settings > Pages > Custom domain
+# as maniva.cgiar.org, with "Enforce HTTPS" ticked once the certificate is issued.
+# A CNAME file has no effect when Pages is published by GitHub Actions, so the
+# repository carries none. CGIAR's DNS holds one record,
+#   maniva.cgiar.org  CNAME  agrdatasci.github.io.
+# GitHub then redirects https://agrdatasci.github.io/maniva/ to the new address,
+# so old links keep working. The site address used in the pages (og:url, hreflang)
+# is BASE_URL in tools/build-site.py.
 
 name: pages
 
