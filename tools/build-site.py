@@ -24,7 +24,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent / "site"
 BASE_URL = "https://maniva.cgiar.org/"
 LANGS = [("en", "English", "EN", "en_US")]  # extended from site/i18n/*.json
-ASSET_PREFIXES = ("logo/", "partners/", "examples/", "pattern/", "styles.css", "main.js", "share-card.png", "version.json")
+ASSET_PREFIXES = ("logo/", "partners/", "examples/", "pattern/", "photos/", "styles.css", "main.js", "share-card.png", "version.json")
 # English words that stay the same in every language and need no translation
 KEEP = {"GitHub", "ORCID", "CC BY 4.0", "CITATION.cff", "maniva", "Version", "1.0.0", "1000FARMS",
         "Kauê de Sousa", "Marie-Angélique Laporte", "Jacob van Etten",
