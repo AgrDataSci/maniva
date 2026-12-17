@@ -4,7 +4,7 @@
   "sources": {
     "knowledge": "AgrDataSci/tricot-knowledge-base, index.json and the topic map in SKILL.md",
     "protocols": "AgrDataSci/tricot-protocols, folders in protocols/",
-    "data": "AgrDataSci/tricot-data, datasets.csv. farmers is the sum of participants over the on-farm, farmer-managed trials in datasets.csv of AgrDataSci/tricot-data-raw (702 trials, commit 70a0922), ahead of their public release",
+    "data": "AgrDataSci/tricot-data-raw, datasets.csv (commit 70a0922), the on-farm, farmer-managed trials. trials is their number, farmers the sum of participants, crops and countries the distinct crop_name and country_iso3. These run ahead of the public tricot-data release until the raw trials are published",
     "analysis": "AgrDataSci/tricot-analysis-workflows, use-cases/ and decisions/, plus the repositories listed under Analysis on the home page",
     "socioeconomic": "AgrDataSci/socioeconomic-data, AVAILABLE-DATA.md (households of the RHoMIS table)",
     "trees": "AgrDataSci/tree-data, datasets.csv (sum of n_trees and n_plots)"
@@ -22,10 +22,10 @@
     "languages": 5
   },
   "data": {
-    "trials": 511,
+    "trials": 702,
     "farmers": 116846,
-    "crops": 41,
-    "countries": 20,
+    "crops": 58,
+    "countries": 26,
     "since": 2011
   },
   "socioeconomic": {
