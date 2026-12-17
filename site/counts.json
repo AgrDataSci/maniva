@@ -1,11 +1,13 @@
 {
   "note": "Counts shown on the home page. Each number is taken from the layer repository named in sources. Update this file when a layer changes, and the page follows in every language.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-17",
   "sources": {
     "knowledge": "AgrDataSci/tricot-knowledge-base, index.json and the topic map in SKILL.md",
     "protocols": "AgrDataSci/tricot-protocols, folders in protocols/",
     "data": "AgrDataSci/tricot-data, datasets.csv",
-    "analysis": "AgrDataSci/tricot-analysis-workflows, use-cases/ and decisions/, plus the repositories listed under Analysis on the home page"
+    "analysis": "AgrDataSci/tricot-analysis-workflows, use-cases/ and decisions/, plus the repositories listed under Analysis on the home page",
+    "socioeconomic": "AgrDataSci/socioeconomic-data, AVAILABLE-DATA.md (households of the RHoMIS table)",
+    "trees": "AgrDataSci/tree-data, datasets.csv (sum of n_trees and n_plots)"
   },
   "knowledge": {
     "summaries": 72,
@@ -24,6 +26,15 @@
     "crops": 41,
     "countries": 20,
     "since": 2011
+  },
+  "socioeconomic": {
+    "households": 53144,
+    "countries": 33
+  },
+  "trees": {
+    "trees": 1046,
+    "plots": 30,
+    "datasets": 1
   },
   "analysis": {
     "use_cases": 13,

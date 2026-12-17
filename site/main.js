@@ -131,7 +131,7 @@
         document.querySelectorAll("[data-count]").forEach(function (el) {
           var path = el.getAttribute("data-count").split(".");
           var v = c[path[0]] && c[path[0]][path[1]];
-          if (typeof v === "number") el.textContent = String(v);
+          if (typeof v === "number") el.textContent = v >= 1000 && path[1] !== "since" ? v.toLocaleString(document.documentElement.lang || "en") : String(v);
         });
       })
       .catch(function () {});
