@@ -233,11 +233,16 @@ main > section > h2, .head-row h2, .work-text h2 { font: 700 30px/1.2 var(--sans
 .area-meta { font-size: 14px; color: var(--ink-soft); }
 .tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
 .tags a:hover { background: var(--green); color: var(--mint); }
+.area-photo { margin: 0; }
+.area-photo img, .why-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.credit { font-size: 12px; color: var(--ink-soft); margin-top: 0.35rem; }
+.why-side { display: grid; gap: 1.25rem; }
+.why-photo { margin: 0; }
 .area-tile { aspect-ratio: 4 / 3; max-height: 300px; width: 100%; justify-self: center; display: grid; place-items: center; }
 .tile-pink { background: var(--pink) url("pattern/topo-pink.png") repeat; background-size: 300px; }
 .tile-mint { background: var(--mint) url("pattern/topo-mint.png") repeat; background-size: 300px; }
 .area-tile span { background: #ffffff; color: var(--green-ink); font: 500 20px/1.2 var(--serif); padding: 0.7rem 1.1rem; border-radius: 3px; }
-@media (max-width: 760px) { .area, .area.flip { grid-template-columns: 1fr; } .area.flip .area-text { order: 0; } .area-tile { aspect-ratio: 3 / 1; } }
+@media (max-width: 760px) { .area, .area.flip { grid-template-columns: 1fr; } .area.flip .area-photo { order: 0; } .area.flip .area-text { order: 0; } .area-tile { aspect-ratio: 3 / 1; } }
 
 /* Trust, as the DTA stats row with rules */
 .cols4 { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
