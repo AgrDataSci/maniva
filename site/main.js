@@ -1,4 +1,4 @@
-// maniva site behaviour: copy buttons, the question router, the home page counts, and the live version.
+// maniva site behaviour: copy buttons, one-click ask links, role tabs, the question router, the home page counts, and the live version.
 // Interface messages come from the #i18n block, which the build fills per language.
 
 (function () {
@@ -72,6 +72,56 @@
       note.textContent = t.routeTo + phrase + ".";
     });
   });
+
+  // One-click ask: open the assistant with the maniva link and the question already typed
+  var askBase = { claude: "https://claude.ai/new?q=", chatgpt: "https://chatgpt.com/?q=" };
+  document.querySelectorAll("[data-ask][data-prompt]").forEach(function (a) {
+    var base = askBase[a.getAttribute("data-ask")];
+    if (!base) return;
+    var prompt = a.getAttribute("data-prompt").replace(/^(https:\/\/github\.com\/AgrDataSci\/maniva)\s+/, "$1\n\n");
+    a.href = base + encodeURIComponent(prompt);
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  // Role tabs
+  var tabs = document.querySelectorAll('.role-tabs [role="tab"]');
+  var select = function (tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute("aria-controls"));
+      if (panel) panel.hidden = !on;
+    });
+  };
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () { select(tab); });
+    tab.addEventListener("keydown", function (e) {
+      var next = e.key === "ArrowRight" ? tabs[(i + 1) % tabs.length] : e.key === "ArrowLeft" ? tabs[(i - 1 + tabs.length) % tabs.length] : null;
+      if (next) { e.preventDefault(); select(next); next.focus(); }
+    });
+  });
+
+  // Section tabs: reading progress and the section in view
+  var subnav = document.querySelector(".subnav");
+  if (subnav) {
+    var bar = subnav.querySelector(".subnav-progress");
+    var links = Array.prototype.slice.call(subnav.querySelectorAll("a[href^='#']"));
+    var onScroll = function () {
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - window.innerHeight;
+      if (bar) bar.style.width = (max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0) + "%";
+      var here = null;
+      links.forEach(function (a) {
+        var sec = document.querySelector(a.getAttribute("href"));
+        if (sec && sec.getBoundingClientRect().top < 120) here = a;
+      });
+      links.forEach(function (a) { a.classList.toggle("is-here", a === here); });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
 
   // Home page counts from counts.json, deployed with the site. The numbers in the page are the fallback.
   if (document.querySelector("[data-count]")) {
