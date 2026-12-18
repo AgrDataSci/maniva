@@ -14,6 +14,7 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ### Changed
 
+- Agrobiodiversity is one data domain with three sub-layers, trees (tree-data), crops (cropdiversity-data, starting with genebank passport data) and livestock (livestock-data), as agreed with Jacob van Etten. Each sub-layer keeps its own repository, and the router sends a question on agrobiodiversity to one sub-layer or to all of them (rule 14 of SKILL.md, rule 20 of AGENTS.md). Passport data are never presented as diversity that farmers grow today. The website diagram, README, llms.txt and the Spanish, French and Portuguese pages follow (18 Dec 2026).
 - The credit line of the website names the Alliance of Bioversity International and CIAT and the CGIAR Digital Transformation Accelerator, and no longer the 1000FARMS team (17 Dec 2026).
 - "Contribute data" invites any data, from field trials, agronomy studies or household surveys, not only tricot trials (17 Dec 2026).
 - The hero names an agronomy and a socio-economic decision beside the variety one, which practices pay off on which soils and which households a new technology reaches, and says the answer comes from the data rather than only the trial data (17 Dec 2026).
