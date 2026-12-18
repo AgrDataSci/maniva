@@ -49,7 +49,7 @@ The same link keeps working as layers are added. Every skill is plain markdown, 
 
 ## The repositories
 
-tricot (triadic comparison of technology options) is the first domain. Since 2011 it has produced on-farm trial data on more than 30 crops in more than 25 countries, standard operating procedures in several languages and a body of peer-reviewed evidence. Environment data are available too. Daily rainfall (CHIRPS), temperature (CHIRTS, AgERA5), elevation and soil (SoilGrids) can be fetched for any point, for use with tricot trials or on their own. Socioeconomic data are available as well. Household surveys, starting with RHoMIS, describe who farms around a trial site or any other place. Tree data have started too, with trees measured one by one on farms in Honduras and Nicaragua. Further domains join as they meet the same standards.
+tricot (triadic comparison of technology options) is the first domain. Since 2011 it has produced on-farm trial data on more than 30 crops in more than 25 countries, standard operating procedures in several languages and a body of peer-reviewed evidence. Environment data are available too. Daily rainfall (CHIRPS), temperature (CHIRTS, AgERA5), elevation and soil (SoilGrids) can be fetched for any point, for use with tricot trials or on their own. Socioeconomic data are available as well. Household surveys, starting with RHoMIS, describe who farms around a trial site or any other place. Agrobiodiversity has started too. It groups trees, crops and livestock, and its first sub-layer holds trees measured one by one on farms in Honduras and Nicaragua. Further domains join as they meet the same standards.
 
 Each layer lives in its own repository, with its own versions, license and DOI. This repository links them.
 
@@ -103,7 +103,23 @@ available      under       under        available       available     started   
 
 Each layer holds one repository per domain, and repositories are named by their domain, so the tricot repositories keep their names as other domains join. A domain adds a repository to a layer only when it has that kind of content, and most domains will add data and workflows alone.
 
-The data layer grows by domain. On-farm testing with tricot, environment data and socio-economic data are available today, and agrobiodiversity has started with tree data. Agrobiodiversity is one domain with three sub-layers, trees (tree-data), crops (cropdiversity-data, starting with genebank passport data) and livestock (livestock-data). Each is its own repository, and a question on agrobiodiversity goes to one sub-layer or to all of them. Breeding and agronomy data are under development, and each will live in its own repository that also works on its own. The socio-economic layer redistributes published household surveys, so the credit and the license stay with the people who produced them. The tree layer publishes measurements of trees on farms and in forests, and each dataset is cited through the papers that first used it. The domains connect through shared keys, what was tested, where and when. A fourth key for the participant or household is proposed. The analysis workflows hold the use cases that join the domains.
+The data layer grows by domain. On-farm testing with tricot, environment data and socio-economic data are available today, and agrobiodiversity has started with tree data. Agrobiodiversity is one domain with three sub-layers, trees (tree-data), crops (cropdiversity-data, starting with genebank passport data) and livestock (livestock-data). Each is its own repository, and a question on agrobiodiversity goes to one sub-layer or to all of them. Breeding and agronomy data are under development, and each will live in its own repository that also works on its own. The socio-economic layer redistributes published household surveys, so the credit and the license stay with the people who produced them. The trees sub-layer publishes measurements of trees on farms and in forests, and each dataset is cited through the papers that first used it. The domains connect through shared keys, what was tested, where and when. A fourth key for the participant or household is proposed. The analysis workflows hold the use cases that join the domains.
+
+### Agrobiodiversity
+
+Agrobiodiversity is one data domain with three sub-layers. Each keeps its own repository, version, license and citation, and works on its own.
+
+| Sub-layer | Repository | What it holds | Status |
+|---|---|---|---|
+| Trees | [tree-data](https://github.com/AgrDataSci/tree-data) | Trees on farms and in forests, measured one tree at a time over the years | Under construction, skill available |
+| Crops | cropdiversity-data | Crop diversity, starting with genebank passport data, such as the accessions compiled in [crop-trust-niches](https://github.com/AgrDataSci/crop-trust-niches) | Planned |
+| Livestock | livestock-data | Livestock diversity, species and breeds | Planned |
+
+The router in `SKILL.md` sends a question on one group to its sub-layer, and a question across groups, such as how diverse a farm or a landscape is, to every sub-layer it needs. The answer keeps the rules, license and citation of each. While a sub-layer is not published, the assistant says so and does not fill the gap from memory.
+
+The sub-layers join on the same shared keys as the rest of the data layer. Where is WGS84 coordinates and administrative units, when is the date of the survey or the collection, and what is the taxon. A common taxonomic backbone for the three sub-layers, and a breed list for livestock, are open points to settle before livestock-data starts.
+
+Passport data describe genebank accessions and where they were collected. They show diversity conserved ex situ, not what farmers grow today, so maniva never presents them as on-farm diversity.
 
 The key called what depends on a common identity for germplasm. The design, and the points open for discussion with partners, are in [`docs/design/germplasm-integration.md`](docs/design/germplasm-integration.md). How the suite stays readable for AI assistants as the data grow, including a proposed agent layer of trial cards and CSV files, is in [`docs/design/agent-access-and-scale.md`](docs/design/agent-access-and-scale.md).
 
