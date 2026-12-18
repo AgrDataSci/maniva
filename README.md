@@ -49,7 +49,7 @@ The same link keeps working as layers are added. Every skill is plain markdown, 
 
 ## The repositories
 
-tricot (triadic comparison of technology options) is the first domain. Since 2011 it has produced on-farm trial data on more than 30 crops in more than 25 countries, standard operating procedures in several languages and a body of peer-reviewed evidence. Environment data are available too. Daily rainfall (CHIRPS), temperature (CHIRTS, AgERA5), elevation and soil (SoilGrids) can be fetched for any point, for use with tricot trials or on their own. Socioeconomic data are available as well. Household surveys, starting with RHoMIS, describe who farms around a trial site or any other place. Tree data have started too, with trees measured one by one on farms in Honduras and Nicaragua. Further domains join as they meet the same standards.
+tricot (triadic comparison of technology options) is the first domain. Since 2011 it has produced on-farm trial data on more than 30 crops in more than 25 countries, standard operating procedures in several languages and a body of peer-reviewed evidence. Environment data are available too. Daily rainfall (CHIRPS), temperature (CHIRTS, AgERA5), elevation and soil (SoilGrids) can be fetched for any point, for use with tricot trials or on their own. Socioeconomic data are available as well. Household surveys, starting with RHoMIS, describe who farms around a trial site or any other place. Agrobiodiversity has started too. It groups trees, crops and livestock, and its first sub-layer holds trees measured one by one on farms in Honduras and Nicaragua. Further domains join as they meet the same standards.
 
 Each layer lives in its own repository, with its own versions, license and DOI. This repository links them.
 
@@ -61,7 +61,9 @@ Each layer lives in its own repository, with its own versions, license and DOI. 
 | [tricot-data](https://github.com/AgrDataSci/tricot-data) | Data | Harmonized trial data in JSON and Parquet, archived on Zenodo | Available, skill available |
 | [environment-data](https://github.com/AgrDataSci/environment-data) | Data | Daily weather, elevation and soil properties for any point, from CHIRPS, CHIRTS, AgERA5, Copernicus DEM and SoilGrids, as agent skills | Active, skill available |
 | [socioeconomic-data](https://github.com/AgrDataSci/socioeconomic-data) | Data | Who farms around a place, from published household surveys redistributed as small tables, starting with RHoMIS (53,144 farm households in 33 countries), and household surveys of tricot trial participants linked to their trial sites. Each dataset keeps the credit and license of its producers. Agent skills match the households to trial sites or any other points | Active, skill available |
-| [tree-data](https://github.com/AgrDataSci/tree-data) | Data | Trees on farms and in forests, measured one tree at a time and followed over the years. The first dataset holds permanent sample plots in coffee and cocoa agroforestry, silvopastoral systems and living fences of Honduras and Nicaragua, 2010 to 2014 (1,046 trees in 30 plots). Each dataset keeps its own license and is cited through its papers | Under construction, skill available |
+| [tree-data](https://github.com/AgrDataSci/tree-data) | Data, agrobiodiversity | Trees on farms and in forests, measured one tree at a time and followed over the years. The first dataset holds permanent sample plots in coffee and cocoa agroforestry, silvopastoral systems and living fences of Honduras and Nicaragua, 2010 to 2014 (1,046 trees in 30 plots). Each dataset keeps its own license and is cited through its papers | Under construction, skill available |
+| cropdiversity-data | Data, agrobiodiversity | Crop diversity, starting with genebank passport data | Planned |
+| livestock-data | Data, agrobiodiversity | Livestock diversity | Planned |
 | [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) | Analysis | The team's analytical approaches, as curated use cases with decision records on methods and their limits, including how trial data link with climate, soil and other environmental data. R scripts are the source of truth, and every use case but one carries a Python translation checked against R | Active, skill available |
 | [gosset](https://github.com/AgrDataSci/gosset), [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools), [climatrends](https://github.com/AgrDataSci/climatrends), [chirps](https://github.com/AgrDataSci/chirps) and [ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis) | Analysis | The R packages the workflows run on, for ranking models, ClimMob data, climate indices and rainfall, plus the workflow behind ClimMob reports | Active, packages on CRAN, report workflow on GitHub |
 | [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset), [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) and [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools) | Analysis | Python ports of the R packages PlackettLuce, gosset, climatrends and ClimMobTools, for people and AI agents that cannot run R. Each mirrors its R package function by function and is tested against values computed in R | Experimental, installed from GitHub |
@@ -81,9 +83,9 @@ knowledge base      protocols             data                                  
                                             │                                       │
     ┌────────────┬───────────┬──────────────┼───────────────┬────────────┐          │
     │            │           │              │               │            │          │
- on-farm     breeding    agronomy     environmental  socio-economic    trees        │
- testing                             CHIRPS, CHIRTS,  RHoMIS, trial   farms and     │
- tricot                                   soil          surveys        forests      │
+ on-farm     breeding    agronomy     environmental  socio-economic   agrobio-      │
+ testing                             CHIRPS, CHIRTS,  RHoMIS, trial   diversity     │
+ tricot                                   soil          surveys       trees first   │
 available      under       under        available       available     started       │
             development development                                                 │
     │            │           │              │               │            │          │
@@ -101,7 +103,23 @@ available      under       under        available       available     started   
 
 Each layer holds one repository per domain, and repositories are named by their domain, so the tricot repositories keep their names as other domains join. A domain adds a repository to a layer only when it has that kind of content, and most domains will add data and workflows alone.
 
-The data layer grows by domain. On-farm testing with tricot, environment data and socio-economic data are available today, and tree data have started with a first dataset. Breeding and agronomy data are under development, and each will live in its own repository that also works on its own. The socio-economic layer redistributes published household surveys, so the credit and the license stay with the people who produced them. The tree layer publishes measurements of trees on farms and in forests, and each dataset is cited through the papers that first used it. The domains connect through shared keys, what was tested, where and when. A fourth key for the participant or household is proposed. The analysis workflows hold the use cases that join the domains.
+The data layer grows by domain. On-farm testing with tricot, environment data and socio-economic data are available today, and agrobiodiversity has started with tree data. Agrobiodiversity is one domain with three sub-layers, trees (tree-data), crops (cropdiversity-data, starting with genebank passport data) and livestock (livestock-data). Each is its own repository, and a question on agrobiodiversity goes to one sub-layer or to all of them. Breeding and agronomy data are under development, and each will live in its own repository that also works on its own. The socio-economic layer redistributes published household surveys, so the credit and the license stay with the people who produced them. The trees sub-layer publishes measurements of trees on farms and in forests, and each dataset is cited through the papers that first used it. The domains connect through shared keys, what was tested, where and when. A fourth key for the participant or household is proposed. The analysis workflows hold the use cases that join the domains.
+
+### Agrobiodiversity
+
+Agrobiodiversity is one data domain with three sub-layers. Each keeps its own repository, version, license and citation, and works on its own.
+
+| Sub-layer | Repository | What it holds | Status |
+|---|---|---|---|
+| Trees | [tree-data](https://github.com/AgrDataSci/tree-data) | Trees on farms and in forests, measured one tree at a time over the years | Under construction, skill available |
+| Crops | cropdiversity-data | Crop diversity, starting with genebank passport data, such as the accessions compiled in [crop-trust-niches](https://github.com/AgrDataSci/crop-trust-niches) | Planned |
+| Livestock | livestock-data | Livestock diversity, species and breeds | Planned |
+
+The router in `SKILL.md` sends a question on one group to its sub-layer, and a question across groups, such as how diverse a farm or a landscape is, to every sub-layer it needs. The answer keeps the rules, license and citation of each. While a sub-layer is not published, the assistant says so and does not fill the gap from memory.
+
+The sub-layers join on the same shared keys as the rest of the data layer. Where is WGS84 coordinates and administrative units, when is the date of the survey or the collection, and what is the taxon. A common taxonomic backbone for the three sub-layers, and a breed list for livestock, are open points to settle before livestock-data starts.
+
+Passport data describe genebank accessions and where they were collected. They show diversity conserved ex situ, not what farmers grow today, so maniva never presents them as on-farm diversity.
 
 The key called what depends on a common identity for germplasm. The design, and the points open for discussion with partners, are in [`docs/design/germplasm-integration.md`](docs/design/germplasm-integration.md). How the suite stays readable for AI assistants as the data grow, including a proposed agent layer of trial cards and CSV files, is in [`docs/design/agent-access-and-scale.md`](docs/design/agent-access-and-scale.md).
 
