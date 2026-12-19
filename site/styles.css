@@ -459,3 +459,6 @@ main > section.before { width: calc(100% - 2 * var(--gut)); max-width: calc(var(
 :root[data-theme="dark"] .partners-strip { background: #f4f6f5; border-top-color: transparent; }
 :root[data-theme="dark"] .partners-in p { color: #2a2a2a; }
 :root[data-theme="dark"] .foot { background: #07130f; }
+
+/* Two links side by side, e.g. GitHub issue and feedback form on use.html */
+.btn-link + .btn-link { margin-left: 1.75rem; }
