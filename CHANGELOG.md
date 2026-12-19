@@ -6,6 +6,10 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ## Unreleased
 
+### Changed
+
+- agronomy-data is available, with ERA merged. The website diagram marks agronomy as available, as the README diagram and table do, and the text in four languages says so (19 Dec 2026).
+
 ### Added
 
 - The README and the website point to agronomy-data, the agronomy domain, which starts with ERA (198,310 observations from 2,916 studies, CC BY 4.0), with carob next. The cross-layer note, rule 15 of `SKILL.md` and rule 21 of `AGENTS.md` no longer call it private, since it is public. The README table, diagram and data-layer text, `llms.txt`, the website diagram, the Data section and its repository tags, and the Spanish, French and Portuguese pages follow (19 Dec 2026).
