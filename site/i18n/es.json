@@ -97,9 +97,6 @@
     "How to use": "Cómo usar",
     "Data sources": "Fuentes de datos",
     "About": "Acerca de",
-    "crops": "cultivos",
-    "countries": "países",
-    "farmers in on-farm trials": "agricultores en ensayos en finca",
     "farm households surveyed": "hogares agrícolas encuestados",
     "trees measured on farms": "árboles medidos en fincas",
     "An open commons for agricultural research": "Un recurso abierto y colaborativo para la investigación agrícola",
@@ -112,7 +109,6 @@
     "Photo: CIAT/Neil Palmer": "Foto: CIAT/Neil Palmer",
     "maniva is an open, AI-ready knowledge infrastructure for agricultural research. It combines open and FAIR research assets with reusable AI skills, so AI assistants can access, interpret and analyse scientific knowledge in a transparent, traceable and reproducible way.": "maniva es una infraestructura de conocimiento abierta y preparada para la IA, al servicio de la investigación agrícola. Combina recursos de investigación abiertos y FAIR con habilidades de IA reutilizables, para que los asistentes de IA puedan acceder al conocimiento científico, interpretarlo y analizarlo de forma transparente, trazable y reproducible.",
     "What is inside": "Qué contiene",
-    "<span class=\"num\" translate=\"no\" data-count=\"data.trials\">702</span> <span class=\"lab\">field trials with farmers, since <span translate=\"no\" data-count=\"data.since\">2011</span></span>": "<span class=\"num\" translate=\"no\" data-count=\"data.trials\">702</span> <span class=\"lab\">ensayos de campo con agricultores, desde <span translate=\"no\" data-count=\"data.since\">2011</span></span>",
     "<span class=\"num\" translate=\"no\" data-count=\"knowledge.summaries\">72</span> <span class=\"lab\">verified publication summaries</span>": "<span class=\"num\" translate=\"no\" data-count=\"knowledge.summaries\">72</span> <span class=\"lab\">resúmenes de publicaciones verificados</span>",
     "<span class=\"num\" translate=\"no\" data-count=\"analysis.use_cases\">13</span> <span class=\"lab\">question-based analysis use cases</span>": "<span class=\"num\" translate=\"no\" data-count=\"analysis.use_cases\">13</span> <span class=\"lab\">casos de uso de análisis basados en preguntas</span>",
     "How it works": "Cómo funciona",
@@ -254,6 +250,10 @@
     "Your AI assistant reads the maniva link. maniva is the knowledge base, and its main skill routes each question to four layers: evidence, protocols, data and analysis. Data covers on-farm testing, environmental and socio-economic data, and agrobiodiversity, with trees available and crops and livestock under development. Agronomy data from ERA are available too, and breeding data are under development. Shared keys on what, where and when connect the layers. Analysis delivers use cases, packages, a project template and reports.": "Su asistente de IA lee el enlace de maniva. maniva es la base de conocimientos, y su habilidad principal dirige cada pregunta a cuatro componentes, evidencia, protocolos, datos y análisis. Los datos incluyen ensayos en finca, datos ambientales y socioeconómicos, y la agrobiodiversidad, con árboles disponibles y cultivos y ganado en desarrollo. Los datos agronómicos de ERA también están disponibles, y los datos de mejoramiento están en desarrollo. Claves compartidas sobre qué, dónde y cuándo conectan los componentes. El análisis ofrece casos de uso, paquetes, una plantilla de proyecto e informes.",
     "Agrobiodiversity": "Agrobiodiversidad",
     "Crops (passport data)": "Cultivos (datos de pasaporte)",
-    "Livestock": "Ganado"
+    "Livestock": "Ganado",
+    "<span class=\"num\" translate=\"no\" data-count=\"agronomy.studies\">2,916</span> <span class=\"lab\">published agronomy studies, with <span translate=\"no\" data-count=\"agronomy.observations\">198,310</span> observations</span>": "<span class=\"num\" translate=\"no\" data-count=\"agronomy.studies\">2,916</span> <span class=\"lab\">estudios agronómicos publicados, con <span translate=\"no\" data-count=\"agronomy.observations\">198,310</span> observaciones</span>",
+    "weather, elevation and soil sources for any point on land": "fuentes de clima, altitud y suelo para cualquier punto en tierra",
+    "countries across all data": "países en todos los datos",
+    "<span class=\"num\" translate=\"no\" data-count=\"data.trials\">702</span> <span class=\"lab\">tricot trials with <span translate=\"no\" data-count=\"data.farmers\">117,143</span> farmers, since <span translate=\"no\" data-count=\"data.since\">2011</span></span>": "<span class=\"num\" translate=\"no\" data-count=\"data.trials\">702</span> <span class=\"lab\">ensayos tricot con <span translate=\"no\" data-count=\"data.farmers\">117,143</span> agricultores, desde <span translate=\"no\" data-count=\"data.since\">2011</span></span>"
   }
 }

@@ -8,6 +8,7 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ### Added
 
+- The website highlights cover every domain in eight tiles, tricot trials with their farmers, ERA studies and observations, RHoMIS households, trees, the five environment sources, countries across all data (64), publication summaries and analysis use cases. `site/counts.json` gains `agronomy`, `environment` and `all`, and the farmer count follows tricot-data-raw (117,143). Spanish, French and Portuguese follow (19 Dec 2026).
 - A coverage map in the README shows where the data of maniva come from, tricot, RHoMIS, ERA and tree plots in 64 countries, each product with its own colour and shape. `tools/coverage-map.py` redraws it from the files the layers publish (19 Dec 2026).
 
 ### Changed
