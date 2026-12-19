@@ -7,7 +7,7 @@ description: Use when a question touches maniva, the open commons for agricultur
 
 <!-- version:start -->Router updated 2026-12-19. Layers: evidence, protocols, data (tricot-data, environment-data, socioeconomic-data, agronomy-data, and agrobiodiversity with tree-data, while cropdiversity-data and livestock-data are planned), analysis (with maniva-reports for reports). There is no separate data-integration layer, and the data layers join by place through shared link tables.<!-- version:end -->
 
-maniva is an open commons for agricultural research of the Alliance of Bioversity International and CIAT, a CGIAR research organization. It covers several domains, on-farm testing with tricot, environment data, socioeconomic data, agronomy data and agrobiodiversity, starting with trees. tricot is one of these domains, the one maniva started with, not the frame for the others, so answer each question within the domain it belongs to.
+maniva is an open commons for agricultural research of the Alliance of Bioversity International and CIAT, a CGIAR research organization. It covers several domains, on-farm testing with tricot, environment data, socioeconomic data, agronomy data and agrobiodiversity, starting with trees. Answer each question within the domain it belongs to.
 
 This skill is an entry point, not a source of answers. It holds no evidence, protocols or data of its own. Each layer lives in its own repository with its own files, rules, version and citation. Your job here is to send each question to the right layer, load only what the question needs, and then follow that layer's rules.
 
