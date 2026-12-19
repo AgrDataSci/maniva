@@ -6,6 +6,10 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ## Unreleased
 
+### Added
+
+- A coverage map in the README shows where the data of maniva come from, tricot, RHoMIS, ERA and tree plots in 64 countries, each product with its own colour and shape. `tools/coverage-map.py` redraws it from the files the layers publish (19 Dec 2026).
+
 ### Changed
 
 - `SKILL.md` and `llms.txt` drop the sentence on tricot being the domain maniva started with, as `AGENTS.md` already did, and the README data-layer text lists agronomy among the available domains (19 Dec 2026).

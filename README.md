@@ -59,6 +59,10 @@ maniva belongs to the Alliance of Bioversity International and CIAT, a CGIAR res
 
 The data domains link to each other by place, through link tables that every layer writes in the same format. Breeding data and further domains join as they meet the same standards. maniva grew out of ten years of tricot research, which set the pattern every layer follows.
 
+<p align="center"><img src="docs/coverage-map.png" alt="World map in the Equal Earth projection showing where the data of maniva come from, in 64 countries. Sky blue squares mark ERA experiment sites in agronomy-data, mostly in Africa and Latin America. Blue circles mark RHoMIS households in socioeconomic-data, in Africa, South and Southeast Asia and Latin America. Vermillion diamonds mark tricot trial sites in tricot-data, in East and West Africa, India and Central America. Green triangles mark tree plots in tree-data, in Honduras and Nicaragua." width="900"></p>
+
+The map shows where the data come from. Each mark is a 0.5 degree cell that holds at least one record with coordinates, and each product keeps its colour and shape in every maniva map. [`tools/coverage-map.py`](tools/coverage-map.py) redraws it from the files the layers publish.
+
 Each layer lives in its own repository, with its own versions, license and DOI. This repository links them.
 
 | Repository | Layer | What it holds | Status |
