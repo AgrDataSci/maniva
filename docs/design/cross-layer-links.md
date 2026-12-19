@@ -6,7 +6,7 @@
 
 This note records how the maniva data layers join each other by place, and how each layer tells people and agents about those joins. The rules are in use in socioeconomic-data and in the first release branch of agronomy-data. tricot-data holds no links and is the anchor the others point to. environment-data and tree-data do not link yet.
 
-agronomy-data is private while its first release is prepared. It starts with ERA, and carob is on the way once its authors agree.
+agronomy-data starts with ERA, and carob is on the way once its authors agree.
 
 ## The problem
 
