@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "commit": "d2e82a4d5c8d1fe290b98d15f1150b6f13aeb370",
-  "committed": "2026-12-19T17:00:51Z",
+  "commit": "fb3cdaf9ba6d2e99d030a46188aa95a537c602c8",
+  "committed": "2026-12-19T17:21:12Z",
   "note": "commit and committed are stamped automatically on every push to main. Bump version by hand at each release."
 }
