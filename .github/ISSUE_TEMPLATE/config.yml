@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private matter or no GitHub account
+    url: mailto:k.desousa@cgiar.org
+    about: Write to the maniva team by email. Use this for anything you do not want to make public.
+  - name: How to use maniva
+    url: https://maniva.cgiar.org/use.html
+    about: Steps, example questions and what a good answer looks like.

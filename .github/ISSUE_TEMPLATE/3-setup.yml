@@ -1,0 +1,40 @@
+name: Setup problem
+description: Your assistant cannot open maniva, a file fails to load or code breaks.
+title: "[Setup] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public, so leave out tokens, passwords, private paths and personal details.
+  - type: input
+    id: assistant
+    attributes:
+      label: Assistant and model
+      placeholder: e.g. Claude Opus 5.5 with web access, ChatGPT 5, Copilot
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: How you reached maniva
+      options:
+        - The maniva link
+        - The second link on the Use maniva page
+        - An uploaded skill
+        - A connector
+        - Other
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened
+      description: What you asked, what the assistant did and any error message.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This issue holds no unpublished data, personal details or credentials.
+          required: true
