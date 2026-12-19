@@ -18,7 +18,7 @@ Visit the website at [maniva.cgiar.org](https://maniva.cgiar.org/).
 
 Agricultural research produces papers, protocols, data and code, but they sit in separate places with nothing linking them. Using them well takes an insider, someone who knows which paper backs a method, which protocol produced a dataset and which script analyses it. Breeders in national programmes, students, modellers, other research teams and funders have to ask that insider. AI assistants fill the gap with generic or invented answers. maniva links these assets and documents them so that anyone, and any AI assistant, can use them without the insider.
 
-maniva makes each asset AI-ready, which means each one comes with a lightweight skill that tells an AI assistant what the asset contains, how to use it and how to cite it. A user of tricot, the on-farm testing approach that is maniva's first domain, can then ask how many farms a trial needs, get the answer from our published evidence, follow the matching protocol, and load the open data behind it, all in one conversation.
+maniva makes each asset AI-ready, which means each one comes with a lightweight skill that tells an AI assistant what the asset contains, how to use it and how to cite it. A breeder can ask how many farms a tricot trial needs, get the answer from published evidence, follow the matching protocol and load the open data behind it. An agronomist can ask what mulching did to maize yields in East Africa and get the published studies behind the answer. Both happen in one conversation.
 
 ## Use it
 
@@ -49,7 +49,15 @@ The same link keeps working as layers are added. Every skill is plain markdown, 
 
 ## The repositories
 
-tricot (triadic comparison of technology options) is the first domain. Since 2011 it has produced on-farm trial data on more than 30 crops in more than 25 countries, standard operating procedures in several languages and a body of peer-reviewed evidence. Environment data are available too. Daily rainfall (CHIRPS), temperature (CHIRTS, AgERA5), elevation and soil (SoilGrids) can be fetched for any point, for use with tricot trials or on their own. Socioeconomic data are available as well. Household surveys, starting with RHoMIS, describe who farms around a trial site or any other place. Agrobiodiversity has started too. It groups trees, crops and livestock, and its first sub-layer holds trees measured one by one on farms in Honduras and Nicaragua. Further domains join as they meet the same standards.
+maniva belongs to the Alliance of Bioversity International and CIAT, a CGIAR research organization. It covers five domains side by side.
+
+- **On-farm testing.** tricot (triadic comparison of technology options) trial data on more than 30 crops in more than 25 countries since 2011, with standard operating procedures in several languages and a body of peer-reviewed evidence.
+- **Environment.** Daily rainfall (CHIRPS), temperature (CHIRTS, AgERA5), elevation and soil (SoilGrids) for any point.
+- **Socioeconomic.** Published household surveys, starting with RHoMIS, that describe who farms around a place.
+- **Agronomy.** Published experiments on farming practices, starting with ERA, and carob next.
+- **Agrobiodiversity.** Trees, crops and livestock, starting with trees measured one by one on farms in Honduras and Nicaragua.
+
+The data domains link to each other by place, through link tables that every layer writes in the same format. Breeding data and further domains join as they meet the same standards. maniva grew out of ten years of tricot research, which set the pattern every layer follows.
 
 Each layer lives in its own repository, with its own versions, license and DOI. This repository links them.
 
