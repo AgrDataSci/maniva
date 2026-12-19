@@ -1,6 +1,6 @@
 # maniva. An open commons for agricultural research
 
-> maniva is an open commons for agricultural research of the Alliance of Bioversity International and CIAT, a CGIAR research organization. One entry point to its domains, on-farm testing with tricot and product testing with users, environment data, socioeconomic data, agronomy data and agrobiodiversity, starting with trees. tricot is one domain among these, the one maniva started with. Each layer (published evidence, protocols, data, analytical approaches) lives in its own repository, with its own skill, rules and citation.
+> maniva is an open commons for agricultural research of the Alliance of Bioversity International and CIAT, a CGIAR research organization. One entry point to its domains, on-farm testing with tricot and product testing with users, environment data, socioeconomic data, agronomy data and agrobiodiversity, starting with trees. Each layer (published evidence, protocols, data, analytical approaches) lives in its own repository, with its own skill, rules and citation.
 
 Write maniva and tricot in lowercase, always, including at the start of a sentence. tricot stands for triadic comparison of technology options.
 
