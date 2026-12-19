@@ -1,0 +1,40 @@
+name: Question maniva cannot answer
+description: Data, evidence or a method you looked for and did not find.
+title: "[Missing] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us what you were looking for. These issues show us where to grow maniva next. Issues are public, so leave out unpublished data and personal details.
+  - type: textarea
+    id: need
+    attributes:
+      label: What you were looking for
+      description: The question, and what you wanted to do with the answer.
+    validations:
+      required: true
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      multiple: true
+      options:
+        - tricot (evidence, protocols, trial data or analysis)
+        - Agronomy (ERA)
+        - Socioeconomic (RHoMIS, trial participant surveys)
+        - Environment (weather, elevation, soil)
+        - Trees
+        - A domain maniva does not cover yet
+  - type: textarea
+    id: source
+    attributes:
+      label: A source that could fill the gap
+      description: A dataset, paper or protocol you know of, with its link or DOI, and whether you hold it yourself.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This issue holds no unpublished data, personal details or credentials.
+          required: true

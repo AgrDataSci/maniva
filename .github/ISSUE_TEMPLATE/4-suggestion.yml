@@ -1,0 +1,19 @@
+name: Suggestion
+description: An idea to make maniva more useful.
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What you would change or add, and who it would help.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This issue holds no unpublished data, personal details or credentials.
+          required: true

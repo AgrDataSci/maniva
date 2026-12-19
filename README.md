@@ -33,6 +33,8 @@ You need no installation and no code.
 
 The assistant answers from the published evidence, protocols, data and analysis in maniva, says which part each statement comes from, and links the sources. When it computes a result, it shows the code it ran. Weather and soil data need a one-time connector, explained in [environment-data](https://github.com/AgrDataSci/environment-data#what-you-need). The [glossary](GLOSSARY.md) explains the words used across maniva, such as layer, skill and connector.
 
+Something wrong or missing? [Open an issue](https://github.com/AgrDataSci/maniva/issues/new/choose) with one of its forms, so the answer helps the next person too. If you have no GitHub account, or the matter is private, write to [k.desousa@cgiar.org](mailto:k.desousa@cgiar.org).
+
 **AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md). They route the question to the right layer and load only what it needs.
 
 ---
