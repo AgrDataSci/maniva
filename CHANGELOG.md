@@ -14,6 +14,7 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ### Changed
 
+- Every "Give feedback" link, in the home page hero, the footers and the README, now opens the same feedback form as the Use maniva page (19 Dec 2026).
 - The website card "On-farm testing is the first use case" becomes "Five domains, one commons", which lists the domains side by side, linked by place, with carob next. Spanish, French and Portuguese follow (19 Dec 2026).
 - `SKILL.md` and `llms.txt` drop the sentence on tricot being the domain maniva started with, as `AGENTS.md` already did, and the README data-layer text lists agronomy among the available domains (19 Dec 2026).
 - The README and the Zenodo description no longer call tricot the first domain. They name the Alliance of Bioversity International and CIAT as owner, list the five domains side by side (on-farm testing with tricot, environment, socioeconomic, agronomy, agrobiodiversity), add the agronomy layer and the links between data layers, and keep the origin in one sentence, that maniva grew out of ten years of tricot research (19 Dec 2026).
