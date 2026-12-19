@@ -67,6 +67,21 @@ Each layer writes its links as plain CSV in `links/` at the root of the reposito
 
 Each layer also writes a `LINKS.md` from its link files with the same script, `links-md.py`. It states the rules, who holds which links, the count of links by criterion and the countries with the most links, so a person or an agent learns what joins what by reading one page. Each README carries the diagram above.
 
+## Names and colours on maps
+
+Every source is named by its product, on maps, in legends, alt text and link files. tricot, RHoMIS, ERA and carob, never a generic label such as on-farm trials, so a reader always sees where a mark comes from.
+
+Each product keeps one Okabe-Ito colour in every maniva map, and the link criterion is shown by the marker shape.
+
+| Product | Colour | Mark |
+|---|---|---|
+| tricot | vermillion #d55e00 | diamond, linked within 1 km or by household id |
+| RHoMIS | blue #0072b2 | circle sized by households |
+| ERA | sky blue #56b4e9 | circle sized by observations |
+| carob | reserved, to be set when it joins | |
+
+Two marks carry the link criteria. Black triangles with a white edge show a link within 5 km, and small yellow squares (#f0e442) with a black edge show a link in the same 0.1° cell. Under simulated deuteranopia, protanopia and tritanopia every pair of colours on one map stays at least 30 CAM02-UCS units apart, and RHoMIS blue and ERA sky blue at least 22.
+
 ## Formats
 
 Every Parquet table in these layers has a CSV beside it, gzipped where the CSV is large, so people who do not use Parquet can still read the data. The link tables are CSV only, since they are small.
