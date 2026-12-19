@@ -6,8 +6,14 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ## Unreleased
 
+### Added
+
+- The website highlights cover every domain in eight tiles, tricot trials with their farmers, ERA studies and observations, RHoMIS households, trees, the five environment sources, countries across all data (64), publication summaries and analysis use cases. `site/counts.json` gains `agronomy`, `environment` and `all`, and the farmer count follows tricot-data-raw (117,143). Spanish, French and Portuguese follow (19 Dec 2026).
+- A coverage map in the README shows where the data of maniva come from, tricot, RHoMIS, ERA and tree plots in 64 countries, each product with its own colour and shape. `tools/coverage-map.py` redraws it from the files the layers publish (19 Dec 2026).
+
 ### Changed
 
+- The website card "On-farm testing is the first use case" becomes "Five domains, one commons", which lists the domains side by side, linked by place, with carob next. Spanish, French and Portuguese follow (19 Dec 2026).
 - `SKILL.md` and `llms.txt` drop the sentence on tricot being the domain maniva started with, as `AGENTS.md` already did, and the README data-layer text lists agronomy among the available domains (19 Dec 2026).
 - The README and the Zenodo description no longer call tricot the first domain. They name the Alliance of Bioversity International and CIAT as owner, list the five domains side by side (on-farm testing with tricot, environment, socioeconomic, agronomy, agrobiodiversity), add the agronomy layer and the links between data layers, and keep the origin in one sentence, that maniva grew out of ten years of tricot research (19 Dec 2026).
 - The agent files treat tricot as one domain of maniva among several, not the frame for the others, and name the Alliance of Bioversity International and CIAT, a CGIAR research organization, as the owner of the commons. `AGENTS.md` (opening, rules 2, 6, 13, 14 and 15, new rule 22 for agronomy-data), `SKILL.md` (description, opening, a route for agronomy-data, rules 1, 6, 8 and 9, new rule 16, fetching and citing) and `llms.txt` follow (19 Dec 2026).

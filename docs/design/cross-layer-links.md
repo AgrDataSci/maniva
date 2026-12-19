@@ -78,7 +78,10 @@ Each product keeps one Okabe-Ito colour in every maniva map, and the link criter
 | tricot | vermillion #d55e00 | diamond, linked within 1 km or by household id |
 | RHoMIS | blue #0072b2 | circle sized by households |
 | ERA | sky blue #56b4e9 | circle sized by observations |
+| tree-data | bluish green #009e73 | triangle |
 | carob | reserved, to be set when it joins | |
+
+On the maniva coverage map, which draws no links, each product also takes its own shape, tricot diamonds, RHoMIS circles, ERA squares and tree triangles, all with a black edge.
 
 Two marks carry the link criteria. Black triangles with a white edge show a link within 5 km, and small yellow squares (#f0e442) with a black edge show a link in the same 0.1° cell. Under simulated deuteranopia, protanopia and tritanopia every pair of colours on one map stays at least 30 CAM02-UCS units apart, and RHoMIS blue and ERA sky blue at least 22.
 
